@@ -44,10 +44,10 @@
       36610
     ],
     "languages": [
+      "English",
+      "Italian",
       "French",
       "Russian",
-      "Italian",
-      "English",
       "Chinese (Simplified)",
       "German",
       "Portuguese (Brazil)"
@@ -142,15 +142,15 @@
       18643
     ],
     "languages": [
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -237,17 +237,17 @@
       70
     ],
     "languages": [
-      "Dutch",
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "English (UK)",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
-      "Spanish (Mexico)",
       "English",
+      "English (UK)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
       "Chinese (Simplified)",
+      "Dutch",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -308,18 +308,18 @@
       66947
     ],
     "languages": [
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
-      "Ukrainian",
+      "Polish",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
+      "Ukrainian",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
@@ -398,11 +398,11 @@
       38799
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Russian",
       "English",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -465,15 +465,15 @@
       16141
     ],
     "languages": [
-      "Polish",
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Chinese (Traditional)",
       "English",
-      "Ukrainian",
+      "Polish",
+      "Chinese (Traditional)",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
-      "German"
+      "Spanish (Spain)",
+      "German",
+      "Ukrainian"
     ],
     "release_dates": [
       {
@@ -595,11 +595,11 @@
       634
     ],
     "languages": [
+      "English",
       "Polish",
+      "Chinese (Traditional)",
       "French",
       "Russian",
-      "Chinese (Traditional)",
-      "English",
       "Chinese (Simplified)",
       "German"
     ],
@@ -688,14 +688,14 @@
       7482
     ],
     "languages": [
-      "Turkish",
-      "French",
+      "English",
       "Polish",
       "Czech",
-      "Spanish (Spain)",
-      "Russian",
       "Italian",
-      "English",
+      "French",
+      "Russian",
+      "Turkish",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -757,6 +757,188 @@
     ]
   },
   {
+    "id": 348268,
+    "name": "Arcane Eats",
+    "cover": {
+      "id": 463996,
+      "image_id": "co9y0s"
+    },
+    "rating": null,
+    "first_release_date": 1804032000,
+    "hypes": 11,
+    "status": null,
+    "follows": null,
+    "themes": [
+      17
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Strategy",
+      "Indie"
+    ],
+    "genre_ids": [
+      15,
+      32
+    ],
+    "developers": [
+      "Wonderbelly Games"
+    ],
+    "developer_ids": [
+      24705
+    ],
+    "publishers": [
+      "Skystone Games"
+    ],
+    "publisher_ids": [
+      28290
+    ],
+    "languages": [
+      "English",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "Russian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "German",
+      "Portuguese (Brazil)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 3,
+        "date": 1804032000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 369843,
+    "name": "Demi and the Fractured Dream",
+    "cover": {
+      "id": 492074,
+      "image_id": "coajoq"
+    },
+    "rating": null,
+    "first_release_date": 1802304000,
+    "hypes": 10,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      17
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Nintendo Switch"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167,
+      130
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      31,
+      32
+    ],
+    "developers": [
+      "Yarn Owl Studios"
+    ],
+    "developer_ids": [
+      77893
+    ],
+    "publishers": [
+      "Annapurna Interactive"
+    ],
+    "publisher_ids": [
+      11662
+    ],
+    "languages": [
+      "English",
+      "Polish",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "French",
+      "Russian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
+      "German",
+      "Portuguese (Brazil)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 11,
+        "date": 1802304000,
+        "status": 6,
+        "platform_name": "Nintendo Switch"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 11,
+        "date": 1802304000,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 11,
+        "date": 1802304000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 11,
+        "date": 1802304000,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 11,
+        "date": 1802304000,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      }
+    ]
+  },
+  {
     "id": 415176,
     "name": "Dungeons & Dragons: Long Rest Tavern",
     "cover": {
@@ -799,17 +981,17 @@
       4501
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Japanese",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
-      "Ukrainian",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
+      "Ukrainian",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
@@ -873,16 +1055,16 @@
       16141
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
       "English",
-      "Ukrainian",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
+      "Ukrainian",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
@@ -921,6 +1103,113 @@
         "date": 1804118400,
         "status": 6,
         "platform_name": "Nintendo Switch 2"
+      }
+    ]
+  },
+  {
+    "id": 404712,
+    "name": "Mr. Records",
+    "cover": {
+      "id": 568455,
+      "image_id": "coc6mf"
+    },
+    "rating": null,
+    "first_release_date": 1805932800,
+    "hypes": 9,
+    "status": null,
+    "follows": null,
+    "themes": [
+      44
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167
+    ],
+    "genres": [
+      "Platform",
+      "Adventure",
+      "Indie",
+      "Arcade"
+    ],
+    "genre_ids": [
+      8,
+      31,
+      32,
+      33
+    ],
+    "developers": [
+      "Glee-Cheese Studio"
+    ],
+    "developer_ids": [
+      34954
+    ],
+    "publishers": [
+      "Wired Productions",
+      "Gamersky Games"
+    ],
+    "publisher_ids": [
+      13699,
+      42648
+    ],
+    "languages": [
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "French",
+      "Russian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
+      "German",
+      "Portuguese (Brazil)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 25,
+        "date": 1805932800,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 25,
+        "date": 1805932800,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 25,
+        "date": 1805932800,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 25,
+        "date": 1805932800,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -971,10 +1260,10 @@
       10865
     ],
     "languages": [
-      "French",
-      "Japanese",
-      "Russian",
       "English",
+      "Japanese",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
       "German",
       "Portuguese (Brazil)"
@@ -1062,14 +1351,14 @@
       18643
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -1168,16 +1457,16 @@
       27828
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Portuguese (Portugal)",
+      "Polish",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -1247,11 +1536,11 @@
       17287
     ],
     "languages": [
+      "English",
       "Polish",
       "French",
-      "Spanish (Spain)",
-      "English",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -1358,10 +1647,10 @@
       2187
     ],
     "languages": [
+      "English",
+      "Chinese (Traditional)",
       "Japanese",
       "Korean",
-      "Chinese (Traditional)",
-      "English",
       "Chinese (Simplified)"
     ],
     "release_dates": [
@@ -1413,19 +1702,19 @@
     ]
   },
   {
-    "id": 371080,
-    "name": "Citystate Metropolis",
+    "id": 347185,
+    "name": "Deep Pixel Melancholy",
     "cover": {
-      "id": 494443,
-      "image_id": "coalij"
+      "id": 462616,
+      "image_id": "co9wyg"
     },
     "rating": null,
-    "first_release_date": null,
+    "first_release_date": 1800316800,
     "hypes": 6,
     "status": null,
     "follows": null,
     "themes": [
-      33
+      43
     ],
     "pop_score": null,
     "platforms": [
@@ -1435,51 +1724,36 @@
       6
     ],
     "genres": [
-      "Simulator",
-      "Strategy",
-      "Indie"
+      "Adventure",
+      "Indie",
+      "Visual Novel"
     ],
     "genre_ids": [
-      13,
-      15,
-      32
+      31,
+      32,
+      34
     ],
     "developers": [
-      "Andy Sztark"
+      "ok/no"
     ],
     "developer_ids": [
-      39234
+      64316
     ],
-    "publishers": [
-      "Andy Sztark"
-    ],
-    "publisher_ids": [
-      39234
-    ],
+    "publishers": [],
+    "publisher_ids": [],
     "languages": [
-      "Dutch",
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Thai",
       "English",
-      "Chinese (Simplified)",
-      "German",
-      "Portuguese (Brazil)"
+      "Spanish (Spain)",
+      "Russian"
     ],
     "release_dates": [
       {
         "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 3,
+        "y": 2027,
+        "m": 1,
+        "d": 19,
+        "date": 1800316800,
+        "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -1541,11 +1815,11 @@
       41350
     ],
     "languages": [
+      "English",
+      "Italian",
       "French",
       "Spanish (Spain)",
-      "Italian",
       "Spanish (Mexico)",
-      "English",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -1742,11 +2016,11 @@
       66173
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Italian",
       "English",
+      "Italian",
+      "French",
+      "Russian",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -1816,10 +2090,10 @@
       36893
     ],
     "languages": [
-      "Russian",
-      "Japanese",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Russian",
       "Chinese (Simplified)"
     ],
     "release_dates": [
@@ -1891,16 +2165,16 @@
       27522
     ],
     "languages": [
-      "Turkish",
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Japanese",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
+      "Turkish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -1998,13 +2272,13 @@
       2262
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
+      "English",
+      "Chinese (Traditional)",
       "Japanese",
       "Italian",
-      "Chinese (Traditional)",
-      "English",
+      "French",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -2096,8 +2370,8 @@
     ],
     "languages": [
       "English",
-      "French",
-      "German"
+      "German",
+      "French"
     ],
     "release_dates": [
       {
@@ -2188,16 +2462,16 @@
       13742
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -2266,14 +2540,14 @@
       19006
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
-      "Italian",
-      "Spanish (Mexico)",
       "English",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "French",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -2381,15 +2655,15 @@
       4091
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -2540,9 +2814,9 @@
       82395
     ],
     "languages": [
-      "French",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "French",
       "Chinese (Simplified)",
       "German"
     ],
@@ -2601,16 +2875,16 @@
       80496
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
-      "Spanish (Mexico)",
       "English",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Korean",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -2671,15 +2945,15 @@
       58056
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -2747,16 +3021,16 @@
       32403
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -2864,16 +3138,16 @@
       73690
     ],
     "languages": [
-      "Hebrew",
-      "Polish",
-      "French",
-      "Arabic",
-      "Russian",
-      "Japanese",
       "English",
-      "Ukrainian",
+      "Polish",
+      "Arabic",
+      "Japanese",
+      "French",
+      "Hebrew",
+      "Russian",
       "Chinese (Simplified)",
       "German",
+      "Ukrainian",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
@@ -2955,32 +3229,32 @@
       57861
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "Spanish (Spain)",
-      "Japanese",
+      "Arabic",
       "Italian",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "French",
+      "Dutch",
+      "Vietnamese",
+      "Swedish",
+      "German",
+      "Danish",
       "Polish",
       "Czech",
-      "Spanish (Mexico)",
-      "Vietnamese",
-      "Dutch",
-      "Norwegian",
-      "Danish",
       "Hungarian",
-      "Chinese (Simplified)",
-      "Swedish",
-      "Arabic",
-      "Russian",
       "Korean",
+      "Spanish (Mexico)",
+      "Ukrainian",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Russian",
+      "Turkish",
+      "Finnish",
       "Thai",
       "English",
-      "Ukrainian",
-      "Finnish",
-      "German"
+      "Portuguese (Portugal)",
+      "Norwegian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
@@ -3044,8 +3318,8 @@
     ],
     "languages": [
       "English",
-      "Chinese (Simplified)",
       "Japanese",
+      "Chinese (Simplified)",
       "Korean"
     ],
     "release_dates": [
@@ -3105,19 +3379,19 @@
       1552
     ],
     "languages": [
-      "Dutch",
-      "Portuguese (Portugal)",
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
+      "Turkish",
       "Chinese (Simplified)",
+      "Dutch",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -3208,19 +3482,19 @@
       86267
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
-      "Italian",
-      "Thai",
-      "Chinese (Traditional)",
       "English",
-      "Ukrainian",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
       "Chinese (Simplified)",
+      "Thai",
+      "Spanish (Spain)",
       "German",
+      "Ukrainian",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
@@ -3347,10 +3621,10 @@
       41724
     ],
     "languages": [
-      "French",
+      "English",
       "Japanese",
       "Korean",
-      "English",
+      "French",
       "Chinese (Simplified)",
       "German"
     ],
@@ -3381,6 +3655,83 @@
         "date": 1785974400,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 347840,
+    "name": "A Heavy Morning",
+    "cover": {
+      "id": 464014,
+      "image_id": "co9y1a"
+    },
+    "rating": null,
+    "first_release_date": 1803945600,
+    "hypes": 3,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "Xbox One"
+    ],
+    "platform_ids": [
+      169,
+      6,
+      49
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      31,
+      32
+    ],
+    "developers": [
+      "Saf Interactive"
+    ],
+    "developer_ids": [
+      82436
+    ],
+    "publishers": [
+      "Bright Gambit"
+    ],
+    "publisher_ids": [
+      59753
+    ],
+    "languages": [
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 2,
+        "date": 1803945600,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 2,
+        "date": 1803945600,
+        "status": 6,
+        "platform_name": "Xbox One"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 3,
+        "d": 2,
+        "date": 1803945600,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
       }
     ]
   },
@@ -3442,15 +3793,15 @@
       30830
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -3552,14 +3903,14 @@
       60176
     ],
     "languages": [
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
       "English",
+      "Polish",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -3738,13 +4089,13 @@
       112
     ],
     "languages": [
-      "French",
+      "English",
       "Polish",
-      "Spanish (Spain)",
+      "Chinese (Traditional)",
       "Japanese",
       "Italian",
-      "Chinese (Traditional)",
-      "English",
+      "French",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -3896,77 +4247,6 @@
     ]
   },
   {
-    "id": 413109,
-    "name": "10 Million Pixels",
-    "cover": {
-      "id": 616852,
-      "image_id": "cod7ys"
-    },
-    "rating": null,
-    "first_release_date": 1796860800,
-    "hypes": 2,
-    "status": null,
-    "follows": null,
-    "themes": [
-      19
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Simulator",
-      "Strategy",
-      "Adventure",
-      "Indie",
-      "Arcade"
-    ],
-    "genre_ids": [
-      13,
-      15,
-      31,
-      32,
-      33
-    ],
-    "developers": [
-      "BATTLE LAB Studios"
-    ],
-    "developer_ids": [
-      83611
-    ],
-    "publishers": [
-      "BATTLE LAB Studios"
-    ],
-    "publisher_ids": [
-      83611
-    ],
-    "languages": [
-      "French",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
-      "English",
-      "Chinese (Simplified)",
-      "German",
-      "Portuguese (Brazil)"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
     "id": 403179,
     "name": "Little Sheep Valley",
     "cover": {
@@ -4013,12 +4293,12 @@
       77325
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
+      "English",
       "Japanese",
       "Korean",
-      "English",
+      "French",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -4199,14 +4479,14 @@
       58374
     ],
     "languages": [
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Russian",
-      "Korean",
-      "Italian",
       "English",
+      "Polish",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -4271,11 +4551,11 @@
       39462
     ],
     "languages": [
-      "Japanese",
-      "Thai",
-      "Chinese (Traditional)",
       "English",
-      "Chinese (Simplified)"
+      "Chinese (Traditional)",
+      "Japanese",
+      "Chinese (Simplified)",
+      "Thai"
     ],
     "release_dates": [
       {
@@ -4385,128 +4665,6 @@
     ]
   },
   {
-    "id": 317112,
-    "name": "Dragon's Brew",
-    "cover": {
-      "id": 523497,
-      "image_id": "cob7xl"
-    },
-    "rating": null,
-    "first_release_date": 1798675200,
-    "hypes": 2,
-    "status": 3,
-    "follows": null,
-    "themes": [
-      17,
-      28
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Mac",
-      "Nintendo Switch"
-    ],
-    "platform_ids": [
-      169,
-      6,
-      167,
-      14,
-      130
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Simulator",
-      "Indie",
-      "Card & Board Game"
-    ],
-    "genre_ids": [
-      12,
-      13,
-      32,
-      35
-    ],
-    "developers": [
-      "Radic Creative"
-    ],
-    "developer_ids": [
-      58363
-    ],
-    "publishers": [
-      "Radic Creative"
-    ],
-    "publisher_ids": [
-      58363
-    ],
-    "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "Dutch",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
-      "Hungarian",
-      "English",
-      "Ukrainian",
-      "Chinese (Simplified)",
-      "German",
-      "Portuguese (Brazil)"
-    ],
-    "release_dates": [
-      {
-        "category": 2,
-        "y": 2026,
-        "m": 12,
-        "d": 31,
-        "date": 1798675200,
-        "status": 6,
-        "platform_name": "Nintendo Switch"
-      },
-      {
-        "category": 2,
-        "y": 2026,
-        "m": 12,
-        "d": 31,
-        "date": 1798675200,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 2,
-        "y": 2026,
-        "m": 12,
-        "d": 31,
-        "date": 1798675200,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 3,
-        "platform_name": "Mac"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
     "id": 312187,
     "name": "Ghost Keeper",
     "cover": {
@@ -4555,18 +4713,18 @@
       40412
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
+      "Turkish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -4652,12 +4810,12 @@
       9790
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
       "English",
+      "Japanese",
+      "French",
+      "Korean",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -4779,17 +4937,17 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Portuguese (Portugal)",
-      "Dutch",
-      "Turkish",
-      "French",
       "Polish",
-      "Spanish (Spain)",
-      "Russian",
+      "Portuguese (Portugal)",
+      "English",
       "Japanese",
       "Italian",
-      "English",
+      "French",
+      "Turkish",
+      "Russian",
+      "Dutch",
       "Vietnamese",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -4826,6 +4984,161 @@
         "m": 12,
         "d": 14,
         "date": 1797206400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 270984,
+    "name": "Design & Conjure",
+    "cover": {
+      "id": 648706,
+      "image_id": "codwjm"
+    },
+    "rating": null,
+    "first_release_date": 1808438400,
+    "hypes": 2,
+    "status": null,
+    "follows": null,
+    "themes": [
+      17,
+      33
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Nintendo Switch"
+    ],
+    "platform_ids": [
+      169,
+      6,
+      167,
+      130
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "Tiny Kiwi Games"
+    ],
+    "developer_ids": [
+      65206
+    ],
+    "publishers": [
+      "Tiny Kiwi Games"
+    ],
+    "publisher_ids": [
+      65206
+    ],
+    "languages": [
+      "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "Korean",
+      "Portuguese (Brazil)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 23,
+        "date": 1808438400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 23,
+        "date": 1808438400,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 23,
+        "date": 1808438400,
+        "status": 6,
+        "platform_name": "Nintendo Switch"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 4,
+        "d": 23,
+        "date": 1808438400,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      }
+    ]
+  },
+  {
+    "id": 240657,
+    "name": "Midnight Horde",
+    "cover": {
+      "id": 483780,
+      "image_id": "coadac"
+    },
+    "rating": null,
+    "first_release_date": 1802649600,
+    "hypes": 2,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      31,
+      32
+    ],
+    "developers": [
+      "Carry Castle"
+    ],
+    "developer_ids": [
+      11611
+    ],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "English",
+      "Japanese",
+      "Russian",
+      "Chinese (Simplified)",
+      "German"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 15,
+        "date": 1802649600,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
@@ -4884,17 +5197,17 @@
       15190
     ],
     "languages": [
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
+      "Turkish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -4994,18 +5307,18 @@
       11662
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
+      "Turkish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -5072,6 +5385,85 @@
         "date": 1800403200,
         "status": 6,
         "platform_name": "Nintendo Switch 2"
+      }
+    ]
+  },
+  {
+    "id": 433604,
+    "name": "How to Christmas",
+    "cover": {
+      "id": 647941,
+      "image_id": "codvyd"
+    },
+    "rating": null,
+    "first_release_date": 1797206400,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      27
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      31,
+      32
+    ],
+    "developers": [
+      "Berm Games"
+    ],
+    "developer_ids": [
+      86494
+    ],
+    "publishers": [
+      "The Bueno Interactive"
+    ],
+    "publisher_ids": [
+      64754
+    ],
+    "languages": [
+      "Italian",
+      "Dutch",
+      "Vietnamese",
+      "Swedish",
+      "German",
+      "Danish",
+      "Polish",
+      "Czech",
+      "Hungarian",
+      "Korean",
+      "Ukrainian",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Finnish",
+      "Russian",
+      "Thai",
+      "English",
+      "Norwegian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 14,
+        "date": 1797206400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -5353,8 +5745,8 @@
     "id": 424286,
     "name": "Bloom & Dine",
     "cover": {
-      "id": 616219,
-      "image_id": "cod7h7"
+      "id": 648901,
+      "image_id": "codwp1"
     },
     "rating": null,
     "first_release_date": 1797552000,
@@ -5394,13 +5786,13 @@
       83535
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Japanese",
-      "Korean",
       "English",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -5459,23 +5851,23 @@
       47677
     ],
     "languages": [
-      "Turkish",
       "Polish",
-      "French",
-      "Czech",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Thai",
-      "Hungarian",
-      "Spanish (Mexico)",
-      "Chinese (Traditional)",
       "English",
-      "Ukrainian",
+      "Czech",
+      "Hungarian",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Turkish",
+      "Russian",
       "Chinese (Simplified)",
+      "Thai",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
+      "Ukrainian",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
@@ -5546,13 +5938,13 @@
       41051
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Korean",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -5637,10 +6029,10 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
+      "English",
+      "Japanese",
       "French",
       "Russian",
-      "Japanese",
-      "English",
       "Chinese (Simplified)",
       "German"
     ],
@@ -5711,68 +6103,6 @@
     ]
   },
   {
-    "id": 418138,
-    "name": "Picross S Climax",
-    "cover": {
-      "id": 605128,
-      "image_id": "cocyx4"
-    },
-    "rating": null,
-    "first_release_date": 1796860800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [],
-    "pop_score": null,
-    "platforms": [
-      "Nintendo Switch 2",
-      "Nintendo Switch"
-    ],
-    "platform_ids": [
-      508,
-      130
-    ],
-    "genres": [
-      "Puzzle"
-    ],
-    "genre_ids": [
-      9
-    ],
-    "developers": [
-      "Jupiter Corporation"
-    ],
-    "developer_ids": [
-      800
-    ],
-    "publishers": [
-      "Jupiter Corporation"
-    ],
-    "publisher_ids": [
-      800
-    ],
-    "languages": [],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 6,
-        "platform_name": "Nintendo Switch"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2"
-      }
-    ]
-  },
-  {
     "id": 416287,
     "name": "Rainbow Tower Defense",
     "cover": {
@@ -5811,14 +6141,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -5875,19 +6205,19 @@
     "publisher_ids": [],
     "languages": [
       "Polish",
-      "French",
-      "Czech",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Hungarian",
       "English",
-      "Ukrainian",
-      "Chinese (Simplified)",
+      "Czech",
+      "Hungarian",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
       "Finnish",
-      "German"
+      "Russian",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "German",
+      "Ukrainian"
     ],
     "release_dates": [
       {
@@ -5950,20 +6280,20 @@
       42648
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Thai",
-      "Chinese (Traditional)",
-      "Spanish (Mexico)",
       "English",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Turkish",
+      "Russian",
       "Chinese (Simplified)",
+      "Thai",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -5993,126 +6323,6 @@
         "d": 14,
         "date": 1797206400,
         "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 411093,
-    "name": "Abyssal Lapidary",
-    "cover": {
-      "id": 617910,
-      "image_id": "cod8s6"
-    },
-    "rating": null,
-    "first_release_date": 1796860800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      17
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      12,
-      13,
-      32
-    ],
-    "developers": [
-      "Light Worm"
-    ],
-    "developer_ids": [
-      83356
-    ],
-    "publishers": [
-      "XD"
-    ],
-    "publisher_ids": [
-      39462
-    ],
-    "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
-      "English",
-      "Chinese (Simplified)",
-      "German"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 410820,
-    "name": "Tinker Islands",
-    "cover": {
-      "id": 585745,
-      "image_id": "cocjyp"
-    },
-    "rating": null,
-    "first_release_date": null,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      31,
-      32
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [
-      "Headup"
-    ],
-    "publisher_ids": [
-      26367
-    ],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 3,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -6158,25 +6368,25 @@
       59039
     ],
     "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "Spanish (Spain)",
-      "Japanese",
       "Italian",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "French",
-      "Polish",
-      "Spanish (Mexico)",
       "Dutch",
+      "German",
+      "Polish",
       "Hungarian",
-      "Chinese (Simplified)",
-      "Russian",
       "Korean",
+      "Spanish (Mexico)",
+      "Ukrainian",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Russian",
+      "Turkish",
       "Thai",
       "English",
-      "Ukrainian",
-      "German"
+      "Portuguese (Portugal)",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
@@ -6227,15 +6437,15 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Chinese (Traditional)",
-      "Spanish (Mexico)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -6297,13 +6507,13 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Russian",
+      "English",
       "Japanese",
       "Italian",
-      "English",
+      "French",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -6367,10 +6577,10 @@
       65577
     ],
     "languages": [
+      "English",
+      "Chinese (Traditional)",
       "Japanese",
       "Korean",
-      "Chinese (Traditional)",
-      "English",
       "Chinese (Simplified)"
     ],
     "release_dates": [
@@ -6400,6 +6610,78 @@
         "date": 1801180800,
         "status": 3,
         "platform_name": "Linux"
+      }
+    ]
+  },
+  {
+    "id": 377662,
+    "name": "Rizz Dungeon: Skeleton Key to My Heart",
+    "cover": {
+      "id": 547853,
+      "image_id": "cobqq5"
+    },
+    "rating": null,
+    "first_release_date": 1802131200,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      17,
+      44
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      3,
+      6
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      31,
+      32
+    ],
+    "developers": [
+      "Snoozy Kazoo"
+    ],
+    "developer_ids": [
+      33065
+    ],
+    "publishers": [
+      "Snoozy Kazoo"
+    ],
+    "publisher_ids": [
+      33065
+    ],
+    "languages": [
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 9,
+        "date": 1802131200,
+        "status": 6,
+        "platform_name": "Linux"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 9,
+        "date": 1802131200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -6436,13 +6718,13 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "French",
-      "Spanish (Spain)",
-      "Italian",
       "English",
+      "Portuguese (Portugal)",
+      "Italian",
+      "French",
+      "Turkish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -6499,9 +6781,9 @@
     ],
     "languages": [
       "English",
+      "Chinese (Traditional)",
       "Japanese",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)"
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -6516,67 +6798,104 @@
     ]
   },
   {
-    "id": 347919,
-    "name": "Outcity",
+    "id": 366585,
+    "name": "Talaka",
     "cover": {
-      "id": 507677,
-      "image_id": "coavq5"
+      "id": 487019,
+      "image_id": "coafsb"
     },
     "rating": null,
-    "first_release_date": 1796860800,
+    "first_release_date": 1800489600,
     "hypes": 1,
     "status": null,
     "follows": null,
     "themes": [
-      33,
-      44
+      1
     ],
     "pop_score": null,
     "platforms": [
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)"
+      "Xbox Series X|S",
+      "PlayStation 4",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Xbox One"
     ],
     "platform_ids": [
-      508,
-      6
+      169,
+      48,
+      6,
+      167,
+      49
     ],
     "genres": [
-      "Simulator",
+      "Hack and slash/Beat 'em up",
+      "Adventure",
       "Indie"
     ],
     "genre_ids": [
-      13,
+      25,
+      31,
       32
     ],
     "developers": [
-      "Titan"
+      "Potato Kid"
     ],
     "developer_ids": [
-      52946
+      68920
     ],
     "publishers": [
-      "indie.io"
+      "Acclaim"
     ],
     "publisher_ids": [
-      55057
+      10535
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Italian",
       "English",
-      "Chinese (Simplified)",
-      "German",
       "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
         "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
+        "y": 2027,
+        "m": 1,
+        "d": 21,
+        "date": 1800489600,
+        "status": 6,
+        "platform_name": "PlayStation 4"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 21,
+        "date": 1800489600,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 21,
+        "date": 1800489600,
+        "status": 6,
+        "platform_name": "Xbox One"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 21,
+        "date": 1800489600,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 21,
+        "date": 1800489600,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
@@ -6702,15 +7021,15 @@
       63406
     ],
     "languages": [
-      "French",
-      "Arabic",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
       "English",
+      "Arabic",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -6777,12 +7096,12 @@
       58784
     ],
     "languages": [
-      "Spanish (Spain)",
+      "English",
       "Japanese",
       "Korean",
-      "Spanish (Mexico)",
-      "English",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -6859,83 +7178,6 @@
     ]
   },
   {
-    "id": 297765,
-    "name": "Airsoft Online",
-    "cover": {
-      "id": 573285,
-      "image_id": "cocacl"
-    },
-    "rating": null,
-    "first_release_date": null,
-    "hypes": 1,
-    "status": 3,
-    "follows": null,
-    "themes": [
-      1
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Shooter",
-      "Simulator",
-      "Sport",
-      "Tactical"
-    ],
-    "genre_ids": [
-      5,
-      13,
-      14,
-      24
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "Portuguese (Portugal)",
-      "Turkish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Italian",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "French",
-      "Polish",
-      "Czech",
-      "Vietnamese",
-      "Dutch",
-      "Norwegian",
-      "Danish",
-      "Hungarian",
-      "Chinese (Simplified)",
-      "Swedish",
-      "Arabic",
-      "Russian",
-      "Korean",
-      "Thai",
-      "English",
-      "Ukrainian",
-      "Finnish",
-      "German"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
     "id": 283926,
     "name": "Animal Shelter 2",
     "cover": {
@@ -6986,17 +7228,17 @@
       38359
     ],
     "languages": [
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Russian",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
+      "Turkish",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -7063,10 +7305,10 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "French",
-      "Japanese",
-      "Chinese (Traditional)",
       "English",
+      "Chinese (Traditional)",
+      "Japanese",
+      "French",
       "Chinese (Simplified)"
     ],
     "release_dates": [
@@ -7112,14 +7354,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Portuguese (Portugal)",
-      "French",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
-      "Italian",
       "English",
+      "Portuguese (Portugal)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -7132,6 +7374,84 @@
         "date": 1796947200,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 258580,
+    "name": "Waking Tides",
+    "cover": {
+      "id": 410174,
+      "image_id": "co8shq"
+    },
+    "rating": null,
+    "first_release_date": 1710547200,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      19
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      169,
+      6
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      31,
+      32
+    ],
+    "developers": [
+      "AirshipFx"
+    ],
+    "developer_ids": [
+      70286
+    ],
+    "publishers": [
+      "AirshipFx"
+    ],
+    "publisher_ids": [
+      70286
+    ],
+    "languages": [
+      "English",
+      "Polish",
+      "Japanese",
+      "French",
+      "Korean",
+      "Russian",
+      "Chinese (Simplified)",
+      "Dutch",
+      "Spanish (Spain)",
+      "German",
+      "Portuguese (Brazil)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2024,
+        "m": 3,
+        "d": 16,
+        "date": 1710547200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 5,
+        "date": 1799107200,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
       }
     ]
   },
@@ -7186,18 +7506,18 @@
       6999
     ],
     "languages": [
-      "Dutch",
-      "Turkish",
-      "French",
-      "Polish",
-      "Spanish (Spain)",
-      "Arabic",
-      "Japanese",
-      "Korean",
-      "Italian",
-      "Chinese (Traditional)",
       "English",
+      "Polish",
+      "Arabic",
+      "Chinese (Traditional)",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Turkish",
       "Chinese (Simplified)",
+      "Dutch",
+      "Spanish (Spain)",
       "German"
     ],
     "release_dates": [
@@ -7245,55 +7565,6 @@
         "date": 1801094400,
         "status": 6,
         "platform_name": "PlayStation 5"
-      }
-    ]
-  },
-  {
-    "id": 244648,
-    "name": "Dark Age Dinos",
-    "cover": {
-      "id": 296923,
-      "image_id": "co6d3v"
-    },
-    "rating": null,
-    "first_release_date": 1796860800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Strategy",
-      "Indie"
-    ],
-    "genre_ids": [
-      12,
-      15,
-      32
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -7353,14 +7624,14 @@
       5040
     ],
     "languages": [
-      "French",
-      "Spanish (Spain)",
-      "Russian",
-      "Japanese",
-      "Korean",
-      "Italian",
       "English",
+      "Japanese",
+      "Italian",
+      "French",
+      "Korean",
+      "Russian",
       "Chinese (Simplified)",
+      "Spanish (Spain)",
       "German",
       "Portuguese (Brazil)"
     ],
@@ -7400,6 +7671,49 @@
         "date": 1800316800,
         "status": 6,
         "platform_name": "PlayStation 5"
+      }
+    ]
+  },
+  {
+    "id": 158636,
+    "name": "Tales of War",
+    "cover": {
+      "id": 195546,
+      "image_id": "co46vu"
+    },
+    "rating": null,
+    "first_release_date": 1802908800,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [],
+    "genre_ids": [],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 2,
+        "d": 18,
+        "date": 1802908800,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
