@@ -17,7 +17,7 @@
       33,
       38
     ],
-    "pop_score": 0.005593319936449,
+    "pop_score": 0.005200365635908,
     "platforms": [
       "Xbox Series X|S",
       "PlayStation 5"
@@ -53,19 +53,19 @@
       139
     ],
     "languages": [
-      "Polish",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
       "Japanese",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
       "English",
+      "Russian",
+      "Chinese (Simplified)",
+      "Polish",
+      "French",
+      "Chinese (Traditional)",
       "Spanish (Mexico)",
       "German",
-      "Russian",
-      "Korean"
+      "Korean",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -106,7 +106,7 @@
       38,
       43
     ],
-    "pop_score": 0.00250284744238,
+    "pop_score": 0.002507826597644,
     "platforms": [
       "Android",
       "PC (Microsoft Windows)",
@@ -136,16 +136,16 @@
       79243
     ],
     "languages": [
-      "Chinese (Traditional)",
       "Japanese",
       "Portuguese (Brazil)",
-      "French",
+      "Russian",
       "Chinese (Simplified)",
-      "English",
+      "French",
+      "Chinese (Traditional)",
       "Thai",
       "German",
-      "Russian",
-      "Korean"
+      "Korean",
+      "English"
     ],
     "release_dates": [
       {
@@ -187,6 +187,93 @@
     ]
   },
   {
+    "id": 429690,
+    "name": "Dirt Town",
+    "cover": {
+      "id": 625499,
+      "image_id": "codemz"
+    },
+    "rating": null,
+    "first_release_date": 1796342400,
+    "hypes": 3,
+    "status": 4,
+    "follows": null,
+    "themes": [
+      33
+    ],
+    "pop_score": 0.001619786017742,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "platform_ids": [
+      6,
+      14
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "Skyturns"
+    ],
+    "developer_ids": [
+      85242
+    ],
+    "publishers": [
+      "Skyturns"
+    ],
+    "publisher_ids": [
+      85242
+    ],
+    "languages": [
+      "Ukrainian",
+      "Russian",
+      "French",
+      "Chinese (Traditional)",
+      "Korean",
+      "English",
+      "Japanese",
+      "Hungarian",
+      "Turkish",
+      "German",
+      "Portuguese (Portugal)",
+      "Italian",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Czech",
+      "Dutch",
+      "Chinese (Simplified)",
+      "Vietnamese",
+      "Spanish (Mexico)",
+      "Polish"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 4,
+        "date": 1796342400,
+        "status": 6,
+        "platform_name": "Mac"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 4,
+        "date": 1796342400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
     "id": 125642,
     "name": "Path of Exile 2",
     "cover": {
@@ -202,7 +289,7 @@
       1,
       17
     ],
-    "pop_score": 0.001762875155068,
+    "pop_score": 0.001591368719185,
     "platforms": [
       "Xbox Series X|S",
       "PC (Microsoft Windows)",
@@ -240,16 +327,16 @@
       13020
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Turkish",
       "Japanese",
-      "French",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "English",
+      "Russian",
+      "Korean",
+      "Turkish",
+      "French",
+      "German",
       "Thai",
-      "German",
-      "Russian",
-      "Korean"
+      "English"
     ],
     "release_dates": [
       {
@@ -314,93 +401,6 @@
         "date": 1796947200,
         "status": 6,
         "platform_name": "Xbox Series X|S"
-      }
-    ]
-  },
-  {
-    "id": 429690,
-    "name": "Dirt Town",
-    "cover": {
-      "id": 625499,
-      "image_id": "codemz"
-    },
-    "rating": null,
-    "first_release_date": 1796342400,
-    "hypes": 3,
-    "status": 4,
-    "follows": null,
-    "themes": [
-      33
-    ],
-    "pop_score": 0.001719347373461,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "platform_ids": [
-      6,
-      14
-    ],
-    "genres": [
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      32
-    ],
-    "developers": [
-      "Skyturns"
-    ],
-    "developer_ids": [
-      85242
-    ],
-    "publishers": [
-      "Skyturns"
-    ],
-    "publisher_ids": [
-      85242
-    ],
-    "languages": [
-      "Turkish",
-      "Ukrainian",
-      "Italian",
-      "Russian",
-      "Spanish (Spain)",
-      "Japanese",
-      "Vietnamese",
-      "Portuguese (Portugal)",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "English",
-      "German",
-      "Czech",
-      "Polish",
-      "Dutch",
-      "Chinese (Traditional)",
-      "Hungarian",
-      "Spanish (Mexico)",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 4,
-        "date": 1796342400,
-        "status": 6,
-        "platform_name": "Mac"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 4,
-        "date": 1796342400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -419,7 +419,7 @@
     "themes": [
       19
     ],
-    "pop_score": 0.001182504733646,
+    "pop_score": 0.00097092436736,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -453,21 +453,21 @@
       48816
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Turkish",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Korean",
       "English",
-      "Thai",
+      "Russian",
+      "Korean",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
       "Spanish (Mexico)",
       "German",
-      "Russian",
-      "Polish"
+      "Thai",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -494,7 +494,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 0.000735135867134,
+    "pop_score": 0.000708064355709,
     "platforms": [
       "Web browser",
       "PC (Microsoft Windows)"
@@ -544,6 +544,64 @@
     ]
   },
   {
+    "id": 419311,
+    "name": "Defilade",
+    "cover": {
+      "id": 608209,
+      "image_id": "cod1ap"
+    },
+    "rating": null,
+    "first_release_date": 1797292800,
+    "hypes": 6,
+    "status": 4,
+    "follows": null,
+    "themes": [
+      39
+    ],
+    "pop_score": 0.000682015165365,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Strategy",
+      "Tactical"
+    ],
+    "genre_ids": [
+      15,
+      24
+    ],
+    "developers": [
+      "RBGames"
+    ],
+    "developer_ids": [
+      86293
+    ],
+    "publishers": [
+      "RBGames"
+    ],
+    "publisher_ids": [
+      86293
+    ],
+    "languages": [
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 15,
+        "date": 1797292800,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
     "id": 405460,
     "name": "The Legend of Zelda: Ocarina of Time",
     "cover": {
@@ -559,7 +617,7 @@
       1,
       17
     ],
-    "pop_score": 0.00071579018642,
+    "pop_score": 0.000653597866808,
     "platforms": [
       "Nintendo Switch 2"
     ],
@@ -587,21 +645,21 @@
       70
     ],
     "languages": [
-      "Polish",
-      "Dutch",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Portuguese (Brazil)",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
       "English (UK)",
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
       "English",
+      "Russian",
+      "Dutch",
+      "Chinese (Simplified)",
+      "French",
+      "Chinese (Traditional)",
       "Spanish (Mexico)",
       "German",
-      "Russian",
-      "Korean"
+      "Korean",
+      "Italian",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -633,7 +691,7 @@
       33,
       38
     ],
-    "pop_score": 0.000645662093831,
+    "pop_score": 0.000561241646498,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -666,11 +724,11 @@
     ],
     "languages": [
       "Spanish (Spain)",
-      "French",
       "Portuguese (Brazil)",
-      "English",
+      "Russian",
+      "French",
       "German",
-      "Russian"
+      "English"
     ],
     "release_dates": [
       {
@@ -694,21 +752,24 @@
     ]
   },
   {
-    "id": 419311,
-    "name": "Defilade",
+    "id": 433549,
+    "name": "Pigeon Agents",
     "cover": {
-      "id": 608209,
-      "image_id": "cod1ap"
+      "id": 647767,
+      "image_id": "codvtj"
     },
     "rating": null,
-    "first_release_date": 1797292800,
-    "hypes": 6,
-    "status": 4,
+    "first_release_date": 1796947200,
+    "hypes": null,
+    "status": null,
     "follows": null,
     "themes": [
-      39
+      1,
+      23,
+      27,
+      40
     ],
-    "pop_score": 0.000594879681957,
+    "pop_score": 0.000492566508319,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -716,37 +777,28 @@
       6
     ],
     "genres": [
-      "Strategy",
-      "Tactical"
+      "Shooter",
+      "Indie"
     ],
     "genre_ids": [
-      15,
-      24
+      5,
+      32
     ],
-    "developers": [
-      "RBGames"
-    ],
-    "developer_ids": [
-      86293
-    ],
-    "publishers": [
-      "RBGames"
-    ],
-    "publisher_ids": [
-      86293
-    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
     "languages": [
-      "English",
-      "Chinese (Simplified)"
+      "English"
     ],
     "release_dates": [
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 15,
-        "date": 1797292800,
-        "status": 3,
+        "d": 11,
+        "date": 1796947200,
+        "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -766,7 +818,7 @@
     "themes": [
       44
     ],
-    "pop_score": 0.000420768555531,
+    "pop_score": 0.000478357859041,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -796,20 +848,20 @@
       28196
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Turkish",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Vietnamese",
-      "Italian",
-      "English",
-      "Thai",
-      "German",
       "Russian",
-      "Korean"
+      "Korean",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Chinese (Traditional)",
+      "Vietnamese",
+      "German",
+      "Thai",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -818,6 +870,59 @@
         "m": 12,
         "d": 15,
         "date": 1797292800,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 433657,
+    "name": "Cut the Bands",
+    "cover": {
+      "id": 648032,
+      "image_id": "codw0w"
+    },
+    "rating": null,
+    "first_release_date": 1795996800,
+    "hypes": null,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": 0.000464149209762,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "Destilion Games"
+    ],
+    "developer_ids": [
+      86521
+    ],
+    "publishers": [
+      "Destilion Games"
+    ],
+    "publisher_ids": [
+      86521
+    ],
+    "languages": [],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 11,
+        "d": 30,
+        "date": 1795996800,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
@@ -838,7 +943,7 @@
     "themes": [
       28
     ],
-    "pop_score": 0.000399004664727,
+    "pop_score": 0.000421523261927,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -864,8 +969,8 @@
       86946
     ],
     "languages": [
-      "English",
-      "German"
+      "German",
+      "English"
     ],
     "release_dates": [
       {
@@ -880,175 +985,66 @@
     ]
   },
   {
-    "id": 403310,
-    "name": "Call of Duty: Modern Warfare 4",
+    "id": 436775,
+    "name": "Trakatrá: Asalto al Boyberry",
     "cover": {
-      "id": 565878,
-      "image_id": "coc4mu"
+      "id": 653255,
+      "image_id": "coe01z"
     },
-    "rating": 80.01007312791026,
-    "first_release_date": 1792713600,
-    "hypes": 61,
+    "rating": null,
+    "first_release_date": 1797552000,
+    "hypes": null,
     "status": null,
     "follows": null,
-    "themes": [
-      1,
-      39
-    ],
-    "pop_score": 0.000377240773924,
+    "themes": [],
+    "pop_score": 0.000364688664813,
     "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
+      "Web browser",
+      "Nintendo DS"
     ],
     "platform_ids": [
-      169,
-      508,
-      6,
-      167
+      82,
+      20
     ],
     "genres": [
-      "Shooter"
+      "Adventure",
+      "Indie"
     ],
     "genre_ids": [
-      5
+      31,
+      32
     ],
     "developers": [
-      "Infinity Ward"
+      "OmenMonkey",
+      "DataBye"
     ],
     "developer_ids": [
-      438
+      87469,
+      87470
     ],
-    "publishers": [
-      "Activision"
-    ],
-    "publisher_ids": [
-      66
-    ],
+    "publishers": [],
+    "publisher_ids": [],
     "languages": [
-      "Polish",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Arabic",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "English",
-      "German",
-      "Russian",
-      "Korean"
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
         "category": 0,
         "y": 2026,
-        "m": 8,
-        "d": 28,
-        "date": 1787875200,
-        "status": 2,
-        "platform_name": "Nintendo Switch 2"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 16,
-        "date": 1792108800,
-        "status": 34,
-        "platform_name": "Nintendo Switch 2"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 8,
-        "d": 28,
-        "date": 1787875200,
-        "status": 2,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 23,
-        "date": 1792713600,
+        "m": 12,
+        "d": 18,
+        "date": 1797552000,
         "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
+        "platform_name": "Web browser"
       },
       {
         "category": 0,
         "y": 2026,
-        "m": 10,
-        "d": 16,
-        "date": 1792108800,
-        "status": 34,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 8,
-        "d": 28,
-        "date": 1787875200,
-        "status": 2,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 23,
-        "date": 1792713600,
+        "m": 12,
+        "d": 18,
+        "date": 1797552000,
         "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 16,
-        "date": 1792108800,
-        "status": 34,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 8,
-        "d": 28,
-        "date": 1787875200,
-        "status": 2,
-        "platform_name": "Xbox Series X|S"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 23,
-        "date": 1792713600,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 16,
-        "date": 1792108800,
-        "status": 34,
-        "platform_name": "Xbox Series X|S"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 23,
-        "date": 1792713600,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2"
+        "platform_name": "Nintendo DS"
       }
     ]
   },
@@ -1067,7 +1063,7 @@
     "themes": [
       17
     ],
-    "pop_score": 0.000355476883121,
+    "pop_score": 0.000329167041617,
     "platforms": [
       "Nintendo Switch 2",
       "Android",
@@ -1105,20 +1101,20 @@
       40242
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Turkish",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
-      "Chinese (Simplified)",
-      "Vietnamese",
-      "Italian",
-      "English",
-      "Thai",
-      "German",
+      "Spanish (Spain)",
       "Russian",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Thai",
+      "Chinese (Traditional)",
+      "Vietnamese",
+      "German",
       "Portuguese (Portugal)",
-      "Korean"
+      "Korean",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -1160,107 +1156,175 @@
     ]
   },
   {
-    "id": 433549,
-    "name": "Pigeon Agents",
+    "id": 403310,
+    "name": "Call of Duty: Modern Warfare 4",
     "cover": {
-      "id": 647767,
-      "image_id": "codvtj"
+      "id": 565878,
+      "image_id": "coc4mu"
     },
-    "rating": null,
-    "first_release_date": 1796947200,
-    "hypes": null,
+    "rating": 80.01007312791026,
+    "first_release_date": 1792713600,
+    "hypes": 61,
     "status": null,
     "follows": null,
     "themes": [
       1,
-      23,
-      27,
-      40
+      39
     ],
-    "pop_score": 0.000343385832674,
+    "pop_score": 0.000317326500552,
     "platforms": [
-      "PC (Microsoft Windows)"
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
     ],
     "platform_ids": [
-      6
+      169,
+      508,
+      6,
+      167
     ],
     "genres": [
-      "Shooter",
-      "Indie"
+      "Shooter"
     ],
     "genre_ids": [
-      5,
-      32
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 11,
-        "date": 1796947200,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 433657,
-    "name": "Cut the Bands",
-    "cover": {
-      "id": 648032,
-      "image_id": "codw0w"
-    },
-    "rating": null,
-    "first_release_date": 1795996800,
-    "hypes": null,
-    "status": null,
-    "follows": null,
-    "themes": [],
-    "pop_score": 0.000328876572139,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      32
+      5
     ],
     "developers": [
-      "Destilion Games"
+      "Infinity Ward"
     ],
     "developer_ids": [
-      86521
+      438
     ],
     "publishers": [
-      "Destilion Games"
+      "Activision"
     ],
     "publisher_ids": [
-      86521
+      66
     ],
-    "languages": [],
+    "languages": [
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Arabic",
+      "English",
+      "Russian",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
+      "German",
+      "Korean",
+      "Italian"
+    ],
     "release_dates": [
       {
         "category": 0,
         "y": 2026,
-        "m": 11,
-        "d": 30,
-        "date": 1795996800,
+        "m": 8,
+        "d": 28,
+        "date": 1787875200,
+        "status": 2,
+        "platform_name": "Nintendo Switch 2"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 16,
+        "date": 1792108800,
+        "status": 34,
+        "platform_name": "Nintendo Switch 2"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 8,
+        "d": 28,
+        "date": 1787875200,
+        "status": 2,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 23,
+        "date": 1792713600,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 16,
+        "date": 1792108800,
+        "status": 34,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 8,
+        "d": 28,
+        "date": 1787875200,
+        "status": 2,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 23,
+        "date": 1792713600,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 16,
+        "date": 1792108800,
+        "status": 34,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 8,
+        "d": 28,
+        "date": 1787875200,
+        "status": 2,
+        "platform_name": "Xbox Series X|S"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 23,
+        "date": 1792713600,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 16,
+        "date": 1792108800,
+        "status": 34,
+        "platform_name": "Xbox Series X|S"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 23,
+        "date": 1792713600,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2"
       }
     ]
   },
@@ -1277,7 +1341,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 0.000304694471246,
+    "pop_score": 0.000314958392339,
     "platforms": [
       "Meta Quest 2",
       "Meta Quest 3"
@@ -1329,91 +1393,6 @@
     ]
   },
   {
-    "id": 250618,
-    "name": "Phantom Blade Zero",
-    "cover": {
-      "id": 591422,
-      "image_id": "cococe"
-    },
-    "rating": 88.76682719048311,
-    "first_release_date": 1793232000,
-    "hypes": 227,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      38
-    ],
-    "pop_score": 0.000246657429104,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      6,
-      167
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Hack and slash/Beat 'em up",
-      "Adventure"
-    ],
-    "genre_ids": [
-      12,
-      25,
-      31
-    ],
-    "developers": [
-      "S-Game"
-    ],
-    "developer_ids": [
-      16409
-    ],
-    "publishers": [
-      "S-Game"
-    ],
-    "publisher_ids": [
-      16409
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Vietnamese",
-      "English",
-      "Thai",
-      "Spanish (Mexico)",
-      "German",
-      "Russian",
-      "Portuguese (Portugal)",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 29,
-        "date": 1793232000,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 29,
-        "date": 1793232000,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      }
-    ]
-  },
-  {
     "id": 429986,
     "name": "Drink the Ocean",
     "cover": {
@@ -1426,7 +1405,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 0.000236984588747,
+    "pop_score": 0.000265228119864,
     "platforms": [
       "Web browser"
     ],
@@ -1467,6 +1446,91 @@
     ]
   },
   {
+    "id": 250618,
+    "name": "Phantom Blade Zero",
+    "cover": {
+      "id": 591422,
+      "image_id": "cococe"
+    },
+    "rating": 88.76682719048311,
+    "first_release_date": 1793232000,
+    "hypes": 227,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      38
+    ],
+    "pop_score": 0.000262860011651,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      6,
+      167
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Hack and slash/Beat 'em up",
+      "Adventure"
+    ],
+    "genre_ids": [
+      12,
+      25,
+      31
+    ],
+    "developers": [
+      "S-Game"
+    ],
+    "developer_ids": [
+      16409
+    ],
+    "publishers": [
+      "S-Game"
+    ],
+    "publisher_ids": [
+      16409
+    ],
+    "languages": [
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Chinese (Simplified)",
+      "French",
+      "Chinese (Traditional)",
+      "Thai",
+      "Vietnamese",
+      "Spanish (Mexico)",
+      "German",
+      "Portuguese (Portugal)",
+      "Korean",
+      "Italian",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 29,
+        "date": 1793232000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 29,
+        "date": 1793232000,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      }
+    ]
+  },
+  {
     "id": 429156,
     "name": "Krillion Space",
     "cover": {
@@ -1483,7 +1547,7 @@
       34,
       43
     ],
-    "pop_score": 0.00022731174839,
+    "pop_score": 0.000227338388455,
     "platforms": [
       "Web browser"
     ],
@@ -1503,10 +1567,10 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
+      "German",
       "Spanish (Spain)",
-      "English",
       "Chinese (Simplified)",
-      "German"
+      "English"
     ],
     "release_dates": [
       {
@@ -1517,6 +1581,73 @@
         "date": 1793664000,
         "status": 6,
         "platform_name": "Web browser"
+      }
+    ]
+  },
+  {
+    "id": 426055,
+    "name": "Project Exhibitionist",
+    "cover": {
+      "id": 617848,
+      "image_id": "cod8qg"
+    },
+    "rating": null,
+    "first_release_date": 1793059200,
+    "hypes": null,
+    "status": null,
+    "follows": null,
+    "themes": [
+      33,
+      42
+    ],
+    "pop_score": 0.000217865955603,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure",
+      "Indie",
+      "Arcade"
+    ],
+    "genre_ids": [
+      12,
+      13,
+      31,
+      32,
+      33
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Korean",
+      "Chinese (Simplified)",
+      "French",
+      "Chinese (Traditional)",
+      "Spanish (Mexico)",
+      "Thai",
+      "Italian",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 27,
+        "date": 1793059200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -1536,7 +1667,7 @@
       19,
       44
     ],
-    "pop_score": 0.000222475328212,
+    "pop_score": 0.00021549784739,
     "platforms": [
       "PC (Microsoft Windows)",
       "Mac"
@@ -1566,10 +1697,10 @@
       86129
     ],
     "languages": [
-      "Chinese (Traditional)",
       "Japanese",
-      "English",
-      "Chinese (Simplified)"
+      "Chinese (Traditional)",
+      "Chinese (Simplified)",
+      "English"
     ],
     "release_dates": [
       {
@@ -1593,6 +1724,77 @@
     ]
   },
   {
+    "id": 422886,
+    "name": "Metro Anomaly",
+    "cover": {
+      "id": 611817,
+      "image_id": "cod42x"
+    },
+    "rating": null,
+    "first_release_date": 1793923200,
+    "hypes": null,
+    "status": null,
+    "follows": null,
+    "themes": [
+      19
+    ],
+    "pop_score": 0.000210761630963,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "Mac"
+    ],
+    "platform_ids": [
+      6,
+      14
+    ],
+    "genres": [
+      "Puzzle",
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      9,
+      13,
+      32
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "German",
+      "Korean",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 11,
+        "d": 6,
+        "date": 1793923200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 11,
+        "d": 6,
+        "date": 1793923200,
+        "status": 6,
+        "platform_name": "Mac"
+      }
+    ]
+  },
+  {
     "id": 415288,
     "name": "Quadrillion Carrots",
     "cover": {
@@ -1605,7 +1807,7 @@
     "status": null,
     "follows": null,
     "themes": [],
-    "pop_score": 0.000222475328212,
+    "pop_score": 0.000206025414537,
     "platforms": [
       "Linux",
       "PC (Microsoft Windows)",
@@ -1633,19 +1835,19 @@
       79015
     ],
     "languages": [
-      "Polish",
-      "Spanish (Spain)",
-      "Turkish",
-      "Ukrainian",
       "Japanese",
-      "French",
+      "Ukrainian",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
       "English",
-      "German",
       "Russian",
-      "Korean"
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "German",
+      "Korean",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -1678,92 +1880,19 @@
     ]
   },
   {
-    "id": 422886,
-    "name": "Metro Anomaly",
+    "id": 434955,
+    "name": "Fire Up the Stadium",
     "cover": {
-      "id": 611817,
-      "image_id": "cod42x"
+      "id": 650632,
+      "image_id": "cody14"
     },
     "rating": null,
-    "first_release_date": 1793923200,
+    "first_release_date": 1797206400,
     "hypes": null,
     "status": null,
     "follows": null,
-    "themes": [
-      19
-    ],
-    "pop_score": 0.000210384277765,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "platform_ids": [
-      6,
-      14
-    ],
-    "genres": [
-      "Puzzle",
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      9,
-      13,
-      32
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "Spanish (Spain)",
-      "Turkish",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "English",
-      "German",
-      "Russian",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 11,
-        "d": 6,
-        "date": 1793923200,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 11,
-        "d": 6,
-        "date": 1793923200,
-        "status": 6,
-        "platform_name": "Mac"
-      }
-    ]
-  },
-  {
-    "id": 374055,
-    "name": "Drawquarium",
-    "cover": {
-      "id": 501899,
-      "image_id": "coar9n"
-    },
-    "rating": null,
-    "first_release_date": 1794528000,
-    "hypes": 4,
-    "status": null,
-    "follows": null,
-    "themes": [
-      33
-    ],
-    "pop_score": 0.000188620386962,
+    "themes": [],
+    "pop_score": 0.000201289198111,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -1778,27 +1907,94 @@
       13,
       32
     ],
-    "developers": [],
-    "developer_ids": [],
+    "developers": [
+      "DNN Interactive"
+    ],
+    "developer_ids": [
+      86951
+    ],
     "publishers": [
-      "rokaplay"
+      "DNN Interactive"
     ],
     "publisher_ids": [
-      16360
+      86951
     ],
     "languages": [
-      "Polish",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
+      "Ukrainian",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
       "English",
-      "German",
+      "Dutch",
       "Russian",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
+      "Swedish",
+      "German",
       "Portuguese (Portugal)",
-      "Korean"
+      "Korean",
+      "Italian"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 14,
+        "date": 1797206400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 425594,
+    "name": "Zombies Aren't Real",
+    "cover": {
+      "id": 623561,
+      "image_id": "codd55"
+    },
+    "rating": null,
+    "first_release_date": 1794528000,
+    "hypes": null,
+    "status": 4,
+    "follows": null,
+    "themes": [],
+    "pop_score": 0.000189448657046,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Strategy"
+    ],
+    "genre_ids": [
+      15
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "Japanese",
+      "Ukrainian",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "English",
+      "Czech",
+      "Russian",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "German",
+      "Korean",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -1807,74 +2003,7 @@
         "m": 11,
         "d": 13,
         "date": 1794528000,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 426055,
-    "name": "Project Exhibitionist",
-    "cover": {
-      "id": 617848,
-      "image_id": "cod8qg"
-    },
-    "rating": null,
-    "first_release_date": 1793059200,
-    "hypes": null,
-    "status": null,
-    "follows": null,
-    "themes": [
-      33,
-      42
-    ],
-    "pop_score": 0.000188620386962,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Simulator",
-      "Adventure",
-      "Indie",
-      "Arcade"
-    ],
-    "genre_ids": [
-      12,
-      13,
-      31,
-      32,
-      33
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Thai",
-      "English",
-      "Spanish (Mexico)",
-      "Russian",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 27,
-        "date": 1793059200,
-        "status": 6,
+        "status": 3,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -1895,7 +2024,7 @@
       1,
       17
     ],
-    "pop_score": 0.000186202176873,
+    "pop_score": 0.00018471244062,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -1927,15 +2056,15 @@
       858
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
+      "Spanish (Spain)",
       "English",
+      "Chinese (Simplified)",
+      "French",
+      "Chinese (Traditional)",
       "German",
-      "Korean"
+      "Korean",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -2004,19 +2133,21 @@
     ]
   },
   {
-    "id": 434955,
-    "name": "Fire Up the Stadium",
+    "id": 374055,
+    "name": "Drawquarium",
     "cover": {
-      "id": 650632,
-      "image_id": "cody14"
+      "id": 501899,
+      "image_id": "coar9n"
     },
     "rating": null,
-    "first_release_date": 1797206400,
-    "hypes": null,
+    "first_release_date": 1794528000,
+    "hypes": 4,
     "status": null,
     "follows": null,
-    "themes": [],
-    "pop_score": 0.000181365756694,
+    "themes": [
+      33
+    ],
+    "pop_score": 0.000172871899554,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -2031,94 +2162,27 @@
       13,
       32
     ],
-    "developers": [
-      "DNN Interactive"
-    ],
-    "developer_ids": [
-      86951
-    ],
-    "publishers": [
-      "DNN Interactive"
-    ],
-    "publisher_ids": [
-      86951
-    ],
-    "languages": [
-      "Polish",
-      "Dutch",
-      "Spanish (Spain)",
-      "Turkish",
-      "Ukrainian",
-      "Chinese (Traditional)",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Swedish",
-      "English",
-      "German",
-      "Russian",
-      "Portuguese (Portugal)",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 14,
-        "date": 1797206400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 425594,
-    "name": "Zombies Aren't Real",
-    "cover": {
-      "id": 623561,
-      "image_id": "codd55"
-    },
-    "rating": null,
-    "first_release_date": 1794528000,
-    "hypes": null,
-    "status": 4,
-    "follows": null,
-    "themes": [],
-    "pop_score": 0.000176529336516,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Strategy"
-    ],
-    "genre_ids": [
-      15
-    ],
     "developers": [],
     "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
+    "publishers": [
+      "rokaplay"
+    ],
+    "publisher_ids": [
+      16360
+    ],
     "languages": [
-      "Spanish (Spain)",
-      "Turkish",
-      "Ukrainian",
       "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Korean",
+      "Spanish (Spain)",
       "English",
-      "German",
       "Russian",
-      "Czech",
-      "Polish"
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
+      "German",
+      "Portuguese (Portugal)",
+      "Korean",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -2127,7 +2191,7 @@
         "m": 11,
         "d": 13,
         "date": 1794528000,
-        "status": 3,
+        "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -2149,7 +2213,7 @@
       27,
       40
     ],
-    "pop_score": 0.000166856496159,
+    "pop_score": 0.000163399466702,
     "platforms": [
       "PC (Microsoft Windows)",
       "Mac"
@@ -2183,21 +2247,21 @@
       81916
     ],
     "languages": [
-      "Polish",
-      "Dutch",
-      "Spanish (Spain)",
-      "Turkish",
       "Japanese",
-      "Arabic",
-      "French",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Vietnamese",
-      "English",
-      "German",
+      "Arabic",
+      "Dutch",
       "Russian",
-      "Korean"
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Vietnamese",
+      "German",
+      "Korean",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -2221,6 +2285,110 @@
     ]
   },
   {
+    "id": 404044,
+    "name": "Rayman Legends Retold",
+    "cover": {
+      "id": 567407,
+      "image_id": "coc5tb"
+    },
+    "rating": null,
+    "first_release_date": 1796256000,
+    "hypes": 66,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      27
+    ],
+    "pop_score": 0.000146822709211,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167
+    ],
+    "genres": [
+      "Platform",
+      "Adventure"
+    ],
+    "genre_ids": [
+      8,
+      31
+    ],
+    "developers": [
+      "Ubisoft Montpellier",
+      "Ubisoft Milan"
+    ],
+    "developer_ids": [
+      702,
+      899
+    ],
+    "publishers": [
+      "Ubisoft Entertainment"
+    ],
+    "publisher_ids": [
+      104
+    ],
+    "languages": [
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "English",
+      "Russian",
+      "Dutch",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
+      "German",
+      "Italian"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 3,
+        "date": 1796256000,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 3,
+        "date": 1796256000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 3,
+        "date": 1796256000,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 3,
+        "date": 1796256000,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      }
+    ]
+  },
+  {
     "id": 427422,
     "name": "No Asteroids",
     "cover": {
@@ -2236,7 +2404,7 @@
       18,
       27
     ],
-    "pop_score": 0.000166856496159,
+    "pop_score": 0.000139718384571,
     "platforms": [
       "PC (Microsoft Windows)",
       "Mac"
@@ -2266,30 +2434,30 @@
       84266
     ],
     "languages": [
-      "Turkish",
       "Ukrainian",
-      "Italian",
       "Russian",
-      "Danish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Arabic",
-      "Swedish",
-      "Vietnamese",
-      "Portuguese (Portugal)",
-      "Finnish",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "English",
-      "German",
-      "Czech",
-      "Polish",
       "Norwegian",
-      "Dutch",
+      "Swedish",
+      "French",
+      "Danish",
+      "Korean",
+      "English",
+      "Japanese",
       "Hungarian",
+      "Turkish",
+      "German",
+      "Portuguese (Portugal)",
+      "Italian",
+      "Finnish",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Arabic",
+      "Czech",
+      "Dutch",
+      "Chinese (Simplified)",
+      "Vietnamese",
       "Spanish (Mexico)",
-      "Korean"
+      "Polish"
     ],
     "release_dates": [
       {
@@ -2328,7 +2496,7 @@
       1,
       18
     ],
-    "pop_score": 0.000154765445712,
+    "pop_score": 0.000132614059932,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -2358,19 +2526,19 @@
       423
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Turkish",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "Korean",
-      "English",
-      "German",
       "Russian",
-      "Polish"
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
+      "German",
+      "Korean",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -2394,22 +2562,23 @@
     ]
   },
   {
-    "id": 404044,
-    "name": "Rayman Legends Retold",
+    "id": 314449,
+    "name": "Hela: Of Mice & Magic",
     "cover": {
-      "id": 567407,
-      "image_id": "coc5tb"
+      "id": 610586,
+      "image_id": "cod34q"
     },
     "rating": null,
-    "first_release_date": 1796256000,
-    "hypes": 66,
+    "first_release_date": 1796083200,
+    "hypes": 53,
     "status": null,
     "follows": null,
     "themes": [
       1,
-      27
+      17,
+      38
     ],
-    "pop_score": 0.000154765445712,
+    "pop_score": 0.00012314162708,
     "platforms": [
       "Xbox Series X|S",
       "Nintendo Switch 2",
@@ -2423,48 +2592,54 @@
       167
     ],
     "genres": [
-      "Platform",
-      "Adventure"
+      "Puzzle",
+      "Role-playing (RPG)",
+      "Simulator",
+      "Adventure",
+      "Indie"
     ],
     "genre_ids": [
-      8,
-      31
+      9,
+      12,
+      13,
+      31,
+      32
     ],
     "developers": [
-      "Ubisoft Montpellier",
-      "Ubisoft Milan"
+      "Windup Games"
     ],
     "developer_ids": [
-      702,
-      899
+      57585
     ],
     "publishers": [
-      "Ubisoft Entertainment"
+      "Shochiku",
+      "Knights Peak"
     ],
     "publisher_ids": [
-      104
+      65577,
+      57363
     ],
     "languages": [
-      "Dutch",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
+      "Ukrainian",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
       "English",
-      "German",
       "Russian",
-      "Polish"
+      "Chinese (Simplified)",
+      "French",
+      "Chinese (Traditional)",
+      "German",
+      "Korean",
+      "Italian"
     ],
     "release_dates": [
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 3,
-        "date": 1796256000,
+        "d": 1,
+        "date": 1796083200,
         "status": 6,
         "platform_name": "Nintendo Switch 2"
       },
@@ -2472,8 +2647,8 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 3,
-        "date": 1796256000,
+        "d": 1,
+        "date": 1796083200,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       },
@@ -2481,8 +2656,8 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 3,
-        "date": 1796256000,
+        "d": 1,
+        "date": 1796083200,
         "status": 6,
         "platform_name": "PlayStation 5"
       },
@@ -2490,99 +2665,413 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 3,
-        "date": 1796256000,
+        "d": 1,
+        "date": 1796083200,
         "status": 6,
         "platform_name": "Xbox Series X|S"
       }
     ]
   },
   {
-    "id": 236665,
-    "name": "Professor Layton and the New World of Steam",
+    "id": 406715,
+    "name": "Too Hot to Be True",
     "cover": {
-      "id": 627841,
-      "image_id": "codgg1"
+      "id": 572880,
+      "image_id": "coca1c"
     },
     "rating": null,
-    "first_release_date": 1796860800,
-    "hypes": 37,
+    "first_release_date": 1797465600,
+    "hypes": 2,
     "status": null,
     "follows": null,
     "themes": [
-      43
+      44
     ],
-    "pop_score": 0.000137837975088,
+    "pop_score": 0.00012314162708,
     "platforms": [
-      "Nintendo Switch 2",
       "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Nintendo Switch"
+      "Mac"
     ],
     "platform_ids": [
-      508,
       6,
-      167,
-      130
+      14
     ],
     "genres": [
-      "Puzzle",
+      "Role-playing (RPG)",
+      "Simulator",
       "Adventure",
       "Visual Novel"
     ],
     "genre_ids": [
-      9,
+      12,
+      13,
       31,
       34
     ],
     "developers": [
-      "LEVEL-5"
+      "StoryTaco.inc"
     ],
     "developer_ids": [
-      837
+      28196
     ],
     "publishers": [
-      "LEVEL-5"
+      "StoryTaco.inc"
     ],
     "publisher_ids": [
-      837
+      28196
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
       "Japanese",
-      "French",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
       "Chinese (Simplified)",
-      "Italian",
-      "English",
+      "French",
+      "Chinese (Traditional)",
+      "Thai",
+      "Spanish (Mexico)",
       "German",
-      "Korean"
+      "Korean",
+      "English"
     ],
     "release_dates": [
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 10,
-        "date": 1796860800,
+        "d": 17,
+        "date": 1797465600,
         "status": 6,
-        "platform_name": "Nintendo Switch"
+        "platform_name": "Mac"
       },
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 10,
-        "date": 1796860800,
+        "d": 17,
+        "date": 1797465600,
         "status": 6,
-        "platform_name": "Nintendo Switch 2"
-      },
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 433517,
+    "name": "Grandma: Black Sea",
+    "cover": {
+      "id": 647672,
+      "image_id": "codvqw"
+    },
+    "rating": null,
+    "first_release_date": 1796169600,
+    "hypes": null,
+    "status": null,
+    "follows": null,
+    "themes": [
+      33
+    ],
+    "pop_score": 0.00012314162708,
+    "platforms": [
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS",
+      "Mac"
+    ],
+    "platform_ids": [
+      34,
+      6,
+      39,
+      14
+    ],
+    "genres": [
+      "Simulator"
+    ],
+    "genre_ids": [
+      13
+    ],
+    "developers": [
+      "RyuAtelier"
+    ],
+    "developer_ids": [
+      86132
+    ],
+    "publishers": [
+      "RyuAtelier"
+    ],
+    "publisher_ids": [
+      86132
+    ],
+    "languages": [
+      "Turkish",
+      "English"
+    ],
+    "release_dates": [
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 10,
-        "date": 1796860800,
+        "d": 2,
+        "date": 1796169600,
+        "status": 6,
+        "platform_name": "iOS"
+      }
+    ]
+  },
+  {
+    "id": 434210,
+    "name": "Gooner Theft Auto Sex",
+    "cover": {
+      "id": 649312,
+      "image_id": "codx0g"
+    },
+    "rating": null,
+    "first_release_date": 1796688000,
+    "hypes": null,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      42
+    ],
+    "pop_score": 0.00012314162708,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Shooter",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      5,
+      31,
+      32
+    ],
+    "developers": [
+      "Icestar North",
+      "Mature Games"
+    ],
+    "developer_ids": [
+      86714,
+      22582
+    ],
+    "publishers": [
+      "Mature Games"
+    ],
+    "publisher_ids": [
+      22582
+    ],
+    "languages": [
+      "Russian",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 8,
+        "date": 1796688000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 433276,
+    "name": "Big Ice",
+    "cover": {
+      "id": 647154,
+      "image_id": "codvci"
+    },
+    "rating": null,
+    "first_release_date": 1794009600,
+    "hypes": null,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": 0.000120773518867,
+    "platforms": [
+      "Web browser"
+    ],
+    "platform_ids": [
+      82
+    ],
+    "genres": [],
+    "genre_ids": [],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 11,
+        "d": 7,
+        "date": 1794009600,
+        "status": 6,
+        "platform_name": "Web browser"
+      }
+    ]
+  },
+  {
+    "id": 434238,
+    "name": "Red Life",
+    "cover": {
+      "id": 649371,
+      "image_id": "codx23"
+    },
+    "rating": null,
+    "first_release_date": 1796947200,
+    "hypes": null,
+    "status": 4,
+    "follows": null,
+    "themes": [
+      21,
+      27,
+      33,
+      38
+    ],
+    "pop_score": 0.000118405410654,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Racing",
+      "Simulator",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      10,
+      13,
+      31,
+      32
+    ],
+    "developers": [
+      "Black Sea Studios"
+    ],
+    "developer_ids": [
+      80366
+    ],
+    "publishers": [
+      "Black Sea Studios"
+    ],
+    "publisher_ids": [
+      80366
+    ],
+    "languages": [
+      "Finnish",
+      "Japanese",
+      "Ukrainian",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "English",
+      "Russian",
+      "Czech",
+      "Hungarian",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Spanish (Mexico)",
+      "Swedish",
+      "German",
+      "Korean",
+      "Italian"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 11,
+        "date": 1796947200,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 408607,
+    "name": "Guns of Eschaton",
+    "cover": {
+      "id": 595834,
+      "image_id": "cocrqy"
+    },
+    "rating": null,
+    "first_release_date": 1796688000,
+    "hypes": 23,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": 0.000116037302441,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      6,
+      167
+    ],
+    "genres": [
+      "Shooter",
+      "Role-playing (RPG)"
+    ],
+    "genre_ids": [
+      5,
+      12
+    ],
+    "developers": [
+      "Eschatology Entertainment"
+    ],
+    "developer_ids": [
+      78752
+    ],
+    "publishers": [
+      "4Divinity"
+    ],
+    "publisher_ids": [
+      53692
+    ],
+    "languages": [
+      "Japanese",
+      "Ukrainian",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Turkish",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Chinese (Traditional)",
+      "Spanish (Mexico)",
+      "German",
+      "Korean",
+      "Italian",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 8,
+        "date": 1796688000,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       },
@@ -2590,10 +3079,121 @@
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 10,
-        "date": 1796860800,
+        "d": 8,
+        "date": 1796688000,
         "status": 6,
         "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 8,
+        "date": 1796688000,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      }
+    ]
+  },
+  {
+    "id": 258775,
+    "name": "Queen's Domain",
+    "cover": {
+      "id": 619805,
+      "image_id": "coda8t"
+    },
+    "rating": null,
+    "first_release_date": 1793318400,
+    "hypes": 14,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      17,
+      21,
+      43
+    ],
+    "pop_score": 0.000113669194227,
+    "platforms": [
+      "Xbox Series X|S",
+      "Nintendo Switch 2",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      508,
+      6,
+      167
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      31,
+      32
+    ],
+    "developers": [
+      "Freshly Baked Games"
+    ],
+    "developer_ids": [
+      77339
+    ],
+    "publishers": [
+      "Future Friends Games"
+    ],
+    "publisher_ids": [
+      27828
+    ],
+    "languages": [
+      "Japanese",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Chinese (Simplified)",
+      "French",
+      "German",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 30,
+        "date": 1793318400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 30,
+        "date": 1793318400,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 30,
+        "date": 1793318400,
+        "status": 6,
+        "platform_name": "Nintendo Switch 2"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 10,
+        "d": 30,
+        "date": 1793318400,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
       }
     ]
   },
@@ -2612,7 +3212,7 @@
     "themes": [
       42
     ],
-    "pop_score": 0.00013058334482,
+    "pop_score": 0.000113669194227,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -2636,14 +3236,14 @@
       52561
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
       "Japanese",
+      "Spanish (Spain)",
       "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "English",
       "Russian",
-      "Korean"
+      "Chinese (Simplified)",
+      "Chinese (Traditional)",
+      "Korean",
+      "English"
     ],
     "release_dates": [
       {
@@ -2654,60 +3254,6 @@
         "date": 1796342400,
         "status": 3,
         "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 418300,
-    "name": "Ame Nochi Hare Onna",
-    "cover": {
-      "id": 602650,
-      "image_id": "cocx0a"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 3,
-    "status": null,
-    "follows": null,
-    "themes": [],
-    "pop_score": 0.000125746924641,
-    "platforms": [
-      "Android",
-      "iOS"
-    ],
-    "platform_ids": [
-      34,
-      39
-    ],
-    "genres": [],
-    "genre_ids": [],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [
-      "Game Freak"
-    ],
-    "publisher_ids": [
-      1617
-    ],
-    "languages": [],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Android"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "iOS"
       }
     ]
   },
@@ -2726,7 +3272,7 @@
     "themes": [
       1
     ],
-    "pop_score": 0.000123328714552,
+    "pop_score": 0.000113669194227,
     "platforms": [
       "PC (Microsoft Windows)"
     ],
@@ -2771,421 +3317,38 @@
     ]
   },
   {
-    "id": 258775,
-    "name": "Queen's Domain",
+    "id": 418300,
+    "name": "Ame Nochi Hare Onna",
     "cover": {
-      "id": 619805,
-      "image_id": "coda8t"
-    },
-    "rating": null,
-    "first_release_date": 1793318400,
-    "hypes": 14,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      17,
-      21,
-      43
-    ],
-    "pop_score": 0.000120910504463,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      508,
-      6,
-      167
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      12,
-      31,
-      32
-    ],
-    "developers": [
-      "Freshly Baked Games"
-    ],
-    "developer_ids": [
-      77339
-    ],
-    "publishers": [
-      "Future Friends Games"
-    ],
-    "publisher_ids": [
-      27828
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "English",
-      "German",
-      "Russian"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 30,
-        "date": 1793318400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 30,
-        "date": 1793318400,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 30,
-        "date": 1793318400,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 10,
-        "d": 30,
-        "date": 1793318400,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
-      }
-    ]
-  },
-  {
-    "id": 314449,
-    "name": "Hela: Of Mice & Magic",
-    "cover": {
-      "id": 610586,
-      "image_id": "cod34q"
-    },
-    "rating": null,
-    "first_release_date": 1796083200,
-    "hypes": 53,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      17,
-      38
-    ],
-    "pop_score": 0.000118492294374,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      508,
-      6,
-      167
-    ],
-    "genres": [
-      "Puzzle",
-      "Role-playing (RPG)",
-      "Simulator",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      9,
-      12,
-      13,
-      31,
-      32
-    ],
-    "developers": [
-      "Windup Games"
-    ],
-    "developer_ids": [
-      57585
-    ],
-    "publishers": [
-      "Shochiku",
-      "Knights Peak"
-    ],
-    "publisher_ids": [
-      65577,
-      57363
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "Ukrainian",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Portuguese (Brazil)",
-      "French",
-      "Chinese (Simplified)",
-      "Italian",
-      "English",
-      "German",
-      "Russian",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 1,
-        "date": 1796083200,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 1,
-        "date": 1796083200,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 1,
-        "date": 1796083200,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 1,
-        "date": 1796083200,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
-      }
-    ]
-  },
-  {
-    "id": 371080,
-    "name": "Citystate Metropolis",
-    "cover": {
-      "id": 494443,
-      "image_id": "coalij"
-    },
-    "rating": null,
-    "first_release_date": 1796860800,
-    "hypes": 6,
-    "status": null,
-    "follows": null,
-    "themes": [
-      33
-    ],
-    "pop_score": 0.000118492294374,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Simulator",
-      "Strategy",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      15,
-      32
-    ],
-    "developers": [
-      "Andy Sztark"
-    ],
-    "developer_ids": [
-      39234
-    ],
-    "publishers": [
-      "Andy Sztark"
-    ],
-    "publisher_ids": [
-      39234
-    ],
-    "languages": [
-      "Polish",
-      "Dutch",
-      "Spanish (Spain)",
-      "Turkish",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "Italian",
-      "English",
-      "Thai",
-      "German",
-      "Russian",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 10,
-        "date": 1796860800,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 406715,
-    "name": "Too Hot to Be True",
-    "cover": {
-      "id": 572880,
-      "image_id": "coca1c"
+      "id": 602650,
+      "image_id": "cocx0a"
     },
     "rating": null,
     "first_release_date": 1797465600,
-    "hypes": 2,
+    "hypes": 3,
     "status": null,
     "follows": null,
-    "themes": [
-      44
-    ],
-    "pop_score": 0.000118492294374,
+    "themes": [],
+    "pop_score": 0.000111301086014,
     "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
+      "Android",
+      "iOS"
     ],
     "platform_ids": [
-      6,
-      14
+      34,
+      39
     ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Simulator",
-      "Adventure",
-      "Visual Novel"
-    ],
-    "genre_ids": [
-      12,
-      13,
-      31,
-      34
-    ],
-    "developers": [
-      "StoryTaco.inc"
-    ],
-    "developer_ids": [
-      28196
-    ],
-    "publishers": [
-      "StoryTaco.inc"
-    ],
-    "publisher_ids": [
-      28196
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "French",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
-      "English",
-      "Spanish (Mexico)",
-      "Thai",
-      "German",
-      "Russian",
-      "Korean"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Mac"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 407724,
-    "name": "Kaiju Princess: Super Survivor Showdown",
-    "cover": {
-      "id": 643962,
-      "image_id": "codsvu"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": null,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      21,
-      27
-    ],
-    "pop_score": 0.000118492294374,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "platform_ids": [
-      6,
-      14
-    ],
-    "genres": [
-      "Indie"
-    ],
-    "genre_ids": [
-      32
-    ],
+    "genres": [],
+    "genre_ids": [],
     "developers": [],
     "developer_ids": [],
     "publishers": [
-      "Mango Party"
+      "Game Freak"
     ],
     "publisher_ids": [
-      41512
+      1617
     ],
-    "languages": [
-      "Chinese (Traditional)",
-      "Japanese",
-      "Chinese (Simplified)",
-      "English",
-      "Russian",
-      "Korean"
-    ],
+    "languages": [],
     "release_dates": [
       {
         "category": 0,
@@ -3194,7 +3357,7 @@
         "d": 17,
         "date": 1797465600,
         "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
+        "platform_name": "Android"
       },
       {
         "category": 0,
@@ -3203,7 +3366,7 @@
         "d": 17,
         "date": 1797465600,
         "status": 6,
-        "platform_name": "Mac"
+        "platform_name": "iOS"
       }
     ]
   }
