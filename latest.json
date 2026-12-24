@@ -102,16 +102,16 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Korean",
-      "French",
-      "Portuguese (Brazil)",
-      "Russian",
       "Chinese (Simplified)",
-      "Spanish (Spain)",
-      "Japanese",
       "Chinese (Traditional)",
-      "English",
-      "German"
+      "Japanese",
+      "Portuguese (Brazil)",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Korean",
+      "Russian",
+      "English"
     ],
     "release_dates": [
       {
@@ -235,9 +235,9 @@
     ],
     "languages": [
       "Japanese",
+      "Chinese (Simplified)",
       "Chinese (Traditional)",
-      "English",
-      "Chinese (Simplified)"
+      "English"
     ],
     "release_dates": [
       {
@@ -300,13 +300,13 @@
       85663
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Russian",
-      "Spanish (Spain)",
-      "Italian",
-      "English",
+      "Chinese (Simplified)",
       "Portuguese (Portugal)",
-      "Chinese (Simplified)"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Russian",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -363,24 +363,24 @@
       47677
     ],
     "languages": [
-      "Korean",
-      "Thai",
-      "French",
+      "Czech",
+      "Chinese (Simplified)",
       "Ukrainian",
       "Chinese (Traditional)",
+      "Turkish",
       "Japanese",
       "Portuguese (Brazil)",
-      "Czech",
-      "Turkish",
-      "Russian",
-      "Spanish (Mexico)",
       "Polish",
+      "German",
+      "French",
       "Spanish (Spain)",
-      "Chinese (Simplified)",
       "Hungarian",
+      "Spanish (Mexico)",
+      "Korean",
+      "Thai",
+      "Russian",
       "Italian",
-      "English",
-      "German"
+      "English"
     ],
     "release_dates": [
       {
@@ -448,18 +448,18 @@
       73024
     ],
     "languages": [
-      "Korean",
-      "French",
-      "Portuguese (Brazil)",
-      "Russian",
-      "Spanish (Mexico)",
-      "Polish",
-      "Spanish (Spain)",
       "Chinese (Simplified)",
-      "Japanese",
       "Chinese (Traditional)",
-      "English",
-      "German"
+      "Japanese",
+      "Portuguese (Brazil)",
+      "Polish",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Korean",
+      "Spanish (Mexico)",
+      "Russian",
+      "English"
     ],
     "release_dates": [
       {
@@ -567,20 +567,20 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "English",
-      "Korean",
-      "French",
-      "German",
-      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
       "Turkish",
-      "Spanish (Mexico)",
-      "Polish",
-      "Spanish (Spain)",
       "Japanese",
-      "Italian",
-      "Russian",
       "Portuguese (Portugal)",
-      "Chinese (Simplified)"
+      "Portuguese (Brazil)",
+      "Polish",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
+      "Korean",
+      "Russian",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -700,15 +700,15 @@
       83535
     ],
     "languages": [
-      "Korean",
-      "French",
-      "Portuguese (Brazil)",
-      "Russian",
       "Chinese (Simplified)",
-      "Spanish (Spain)",
       "Japanese",
-      "English",
-      "German"
+      "Portuguese (Brazil)",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Korean",
+      "Russian",
+      "English"
     ],
     "release_dates": [
       {
@@ -728,386 +728,6 @@
         "date": 1797638400,
         "status": 6,
         "platform_name": "Mac"
-      }
-    ]
-  },
-  {
-    "id": 418300,
-    "name": "Ame Nochi Hare Onna",
-    "cover": {
-      "id": 602650,
-      "image_id": "cocx0a"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 3,
-    "status": null,
-    "follows": null,
-    "themes": [],
-    "pop_score": null,
-    "platforms": [
-      "Android",
-      "iOS"
-    ],
-    "platform_ids": [
-      34,
-      39
-    ],
-    "genres": [],
-    "genre_ids": [],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [
-      "Game Freak"
-    ],
-    "publisher_ids": [
-      1617
-    ],
-    "languages": [],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Android"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "iOS"
-      }
-    ]
-  },
-  {
-    "id": 406715,
-    "name": "Too Hot to Be True",
-    "cover": {
-      "id": 572880,
-      "image_id": "coca1c"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 2,
-    "status": null,
-    "follows": null,
-    "themes": [
-      44
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "Mac"
-    ],
-    "platform_ids": [
-      6,
-      14
-    ],
-    "genres": [
-      "Role-playing (RPG)",
-      "Simulator",
-      "Adventure",
-      "Visual Novel"
-    ],
-    "genre_ids": [
-      12,
-      13,
-      31,
-      34
-    ],
-    "developers": [
-      "StoryTaco.inc"
-    ],
-    "developer_ids": [
-      28196
-    ],
-    "publishers": [
-      "StoryTaco.inc"
-    ],
-    "publisher_ids": [
-      28196
-    ],
-    "languages": [
-      "Korean",
-      "Thai",
-      "French",
-      "German",
-      "Portuguese (Brazil)",
-      "Russian",
-      "Spanish (Mexico)",
-      "Spanish (Spain)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "English",
-      "Chinese (Simplified)"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Mac"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 403093,
-    "name": "Archivist: Tidy Up & Sort",
-    "cover": {
-      "id": 598828,
-      "image_id": "cocu24"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 2,
-    "status": null,
-    "follows": null,
-    "themes": [
-      33
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Simulator"
-    ],
-    "genre_ids": [
-      13
-    ],
-    "developers": [
-      "Hanpan",
-      "Done by Pan"
-    ],
-    "developer_ids": [
-      87241,
-      79780
-    ],
-    "publishers": [
-      "Hanpan",
-      "Done by Pan"
-    ],
-    "publisher_ids": [
-      87241,
-      79780
-    ],
-    "languages": [
-      "French",
-      "English (UK)",
-      "Chinese (Simplified)",
-      "Spanish (Spain)",
-      "English",
-      "Russian"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 429193,
-    "name": "Dull Ache",
-    "cover": {
-      "id": 624002,
-      "image_id": "coddhe"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      19
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Adventure"
-    ],
-    "genre_ids": [
-      31
-    ],
-    "developers": [
-      "PurpleInsomnia Games"
-    ],
-    "developer_ids": [
-      79742
-    ],
-    "publishers": [
-      "PurpleInsomnia Games"
-    ],
-    "publisher_ids": [
-      79742
-    ],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 406932,
-    "name": "School Owner Simulator",
-    "cover": {
-      "id": 572170,
-      "image_id": "coc9hm"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      32
-    ],
-    "developers": [
-      "Bewolba Studios"
-    ],
-    "developer_ids": [
-      59039
-    ],
-    "publishers": [
-      "Bewolba Studios"
-    ],
-    "publisher_ids": [
-      59039
-    ],
-    "languages": [
-      "English",
-      "Portuguese (Brazil)",
-      "Spanish (Spain)",
-      "Dutch",
-      "Italian",
-      "Chinese (Simplified)",
-      "Thai",
-      "Hungarian",
-      "Russian",
-      "Turkish",
-      "Spanish (Mexico)",
-      "Japanese",
-      "Portuguese (Portugal)",
-      "German",
-      "Korean",
-      "French",
-      "Polish",
-      "Chinese (Traditional)",
-      "Ukrainian"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 311834,
-    "name": "Meat Engine",
-    "cover": {
-      "id": 487282,
-      "image_id": "coafzm"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      18,
-      19
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Shooter",
-      "Adventure"
-    ],
-    "genre_ids": [
-      5,
-      31
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -1158,20 +778,20 @@
       87407
     ],
     "languages": [
-      "Korean",
-      "French",
-      "German",
-      "Ukrainian",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "Turkish",
-      "Polish",
-      "Spanish (Spain)",
       "Chinese (Simplified)",
+      "Chinese (Traditional)",
+      "Ukrainian",
       "Japanese",
+      "Turkish",
+      "Portuguese (Brazil)",
+      "Polish",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Korean",
+      "Russian",
       "Italian",
-      "English",
-      "Russian"
+      "English"
     ],
     "release_dates": [
       {
@@ -1252,15 +872,15 @@
       83400
     ],
     "languages": [
-      "French",
-      "Ukrainian",
-      "Portuguese (Brazil)",
-      "Russian",
       "Chinese (Simplified)",
-      "Spanish (Spain)",
+      "Ukrainian",
       "Japanese",
-      "English",
-      "German"
+      "Portuguese (Brazil)",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Russian",
+      "English"
     ],
     "release_dates": [
       {
@@ -1336,8 +956,8 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "English",
-      "French"
+      "French",
+      "English"
     ],
     "release_dates": [
       {
@@ -1357,190 +977,6 @@
         "date": 1780531200,
         "status": 3,
         "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 298072,
-    "name": "Pirates: Rogue's Fortune",
-    "cover": {
-      "id": 522020,
-      "image_id": "cob6sk"
-    },
-    "rating": null,
-    "first_release_date": 1797465600,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Linux",
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      3,
-      6
-    ],
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      31,
-      32
-    ],
-    "developers": [
-      "Ninpô Game Studio"
-    ],
-    "developer_ids": [
-      71045
-    ],
-    "publishers": [
-      "Ninpô Game Studio"
-    ],
-    "publisher_ids": [
-      71045
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "English",
-      "French",
-      "German"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 3,
-        "d": 4,
-        "date": 1772582400,
-        "status": 3,
-        "platform_name": "Linux"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 3,
-        "d": 4,
-        "date": 1772582400,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Linux"
-      }
-    ]
-  },
-  {
-    "id": 283926,
-    "name": "Animal Shelter 2",
-    "cover": {
-      "id": 429090,
-      "image_id": "co9736"
-    },
-    "rating": null,
-    "first_release_date": 1753228800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      28
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      6,
-      167
-    ],
-    "genres": [
-      "Simulator",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      31,
-      32
-    ],
-    "developers": [
-      "Games Incubator"
-    ],
-    "developer_ids": [
-      38359
-    ],
-    "publishers": [
-      "PlayWay",
-      "Games Incubator"
-    ],
-    "publisher_ids": [
-      24060,
-      38359
-    ],
-    "languages": [
-      "Korean",
-      "French",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "Russian",
-      "Turkish",
-      "Polish",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Japanese",
-      "Italian",
-      "English",
-      "German"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 7,
-        "d": 23,
-        "date": 1753228800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 8,
-        "d": 27,
-        "date": 1787788800,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
       }
     ]
   },
@@ -1599,18 +1035,18 @@
       49375
     ],
     "languages": [
-      "English",
-      "Korean",
-      "French",
-      "German",
-      "Portuguese (Brazil)",
-      "Turkish",
-      "Spanish (Spain)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "Russian",
       "Chinese (Simplified)",
-      "Italian"
+      "Chinese (Traditional)",
+      "Japanese",
+      "Turkish",
+      "Portuguese (Brazil)",
+      "German",
+      "French",
+      "Spanish (Spain)",
+      "Korean",
+      "Russian",
+      "Italian",
+      "English"
     ],
     "release_dates": [
       {
@@ -1666,108 +1102,6 @@
         "date": 1797811200,
         "status": 6,
         "platform_name": "Xbox Series X|S"
-      }
-    ]
-  },
-  {
-    "id": 249013,
-    "name": "The Precinct",
-    "cover": {
-      "id": 447481,
-      "image_id": "co9la1"
-    },
-    "rating": 58.29281728235429,
-    "first_release_date": 1747094400,
-    "hypes": 37,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      33,
-      38
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      169,
-      508,
-      6,
-      167
-    ],
-    "genres": [
-      "Simulator",
-      "Indie"
-    ],
-    "genre_ids": [
-      13,
-      32
-    ],
-    "developers": [
-      "Fallen Tree Games"
-    ],
-    "developer_ids": [
-      7875
-    ],
-    "publishers": [
-      "Kwalee"
-    ],
-    "publisher_ids": [
-      18643
-    ],
-    "languages": [
-      "Korean",
-      "French",
-      "Portuguese (Brazil)",
-      "Russian",
-      "Polish",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Japanese",
-      "Chinese (Traditional)",
-      "English",
-      "German"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 5,
-        "d": 13,
-        "date": 1747094400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 5,
-        "d": 13,
-        "date": 1747094400,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 5,
-        "d": 13,
-        "date": 1747094400,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 17,
-        "date": 1797465600,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2"
       }
     ]
   },
