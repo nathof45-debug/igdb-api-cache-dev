@@ -40,11 +40,11 @@
       57256
     ],
     "languages": [
+      "English",
       "Chinese (Traditional)",
-      "Chinese (Simplified)",
-      "Japanese",
       "Korean",
-      "English"
+      "Chinese (Simplified)",
+      "Japanese"
     ],
     "release_dates": [
       {
@@ -95,14 +95,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Spanish (Spain)",
-      "Russian",
+      "Italian",
       "French",
-      "Chinese (Simplified)",
-      "Japanese",
-      "German",
       "English",
-      "Italian"
+      "German",
+      "Chinese (Simplified)",
+      "Russian",
+      "Japanese",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -210,34 +210,34 @@
       60323
     ],
     "languages": [
+      "Arabic",
+      "Danish",
+      "English",
       "Chinese (Traditional)",
+      "Dutch",
+      "Finnish",
+      "Korean",
+      "Czech",
+      "Spanish (Spain)",
+      "Thai",
       "Hebrew",
       "Hungarian",
-      "Danish",
-      "Portuguese (Portugal)",
-      "Thai",
-      "Vietnamese",
-      "Arabic",
-      "Japanese",
-      "Norwegian",
-      "Portuguese (Brazil)",
-      "Czech",
-      "Polish",
-      "Swedish",
-      "Spanish (Mexico)",
-      "French",
       "German",
-      "English (UK)",
-      "English",
-      "Italian",
-      "Finnish",
-      "Spanish (Spain)",
-      "Russian",
       "Chinese (Simplified)",
+      "Russian",
+      "Swedish",
       "Turkish",
-      "Ukrainian",
-      "Korean",
-      "Dutch"
+      "Norwegian",
+      "English (UK)",
+      "Japanese",
+      "Portuguese (Portugal)",
+      "Portuguese (Brazil)",
+      "Polish",
+      "Italian",
+      "French",
+      "Spanish (Mexico)",
+      "Vietnamese",
+      "Ukrainian"
     ],
     "release_dates": [
       {
@@ -354,16 +354,16 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Chinese (Traditional)",
-      "Spanish (Spain)",
-      "Russian",
       "French",
+      "English",
+      "German",
+      "Chinese (Traditional)",
       "Chinese (Simplified)",
+      "Korean",
+      "Russian",
       "Japanese",
       "Portuguese (Brazil)",
-      "German",
-      "Korean",
-      "English"
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -486,9 +486,9 @@
       19546
     ],
     "languages": [
-      "Chinese (Traditional)",
       "English",
       "Chinese (Simplified)",
+      "Chinese (Traditional)",
       "Japanese"
     ],
     "release_dates": [
@@ -552,13 +552,13 @@
       85663
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Russian",
-      "Chinese (Simplified)",
-      "Portuguese (Brazil)",
+      "Italian",
       "English",
+      "Chinese (Simplified)",
+      "Russian",
       "Portuguese (Portugal)",
-      "Italian"
+      "Portuguese (Brazil)",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -619,20 +619,20 @@
       87407
     ],
     "languages": [
+      "Italian",
+      "French",
+      "English",
+      "German",
       "Chinese (Traditional)",
-      "Spanish (Spain)",
+      "Ukrainian",
+      "Korean",
       "Russian",
       "Chinese (Simplified)",
-      "French",
-      "Turkish",
       "Japanese",
+      "Turkish",
       "Portuguese (Brazil)",
-      "Ukrainian",
-      "German",
-      "Korean",
-      "Polish",
-      "English",
-      "Italian"
+      "Spanish (Spain)",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -713,15 +713,15 @@
       83400
     ],
     "languages": [
-      "Spanish (Spain)",
-      "Russian",
       "French",
+      "English",
+      "German",
+      "Ukrainian",
       "Chinese (Simplified)",
+      "Russian",
       "Japanese",
       "Portuguese (Brazil)",
-      "Ukrainian",
-      "German",
-      "English"
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -759,6 +759,104 @@
         "date": 1794355200,
         "status": 3,
         "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 380960,
+    "name": "ReStory: Chill Electronics Repairs",
+    "cover": {
+      "id": 512791,
+      "image_id": "coazo7"
+    },
+    "rating": 69.80269632259272,
+    "first_release_date": 1785974400,
+    "hypes": 21,
+    "status": null,
+    "follows": null,
+    "themes": [
+      28
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Android",
+      "PC (Microsoft Windows)",
+      "iOS",
+      "Mac"
+    ],
+    "platform_ids": [
+      34,
+      6,
+      39,
+      14
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "Mandragora"
+    ],
+    "developer_ids": [
+      6109
+    ],
+    "publishers": [
+      "tinyBuild"
+    ],
+    "publisher_ids": [
+      5040
+    ],
+    "languages": [
+      "French",
+      "English",
+      "German",
+      "Korean",
+      "Russian",
+      "Chinese (Simplified)",
+      "Japanese",
+      "Portuguese (Brazil)",
+      "Spanish (Spain)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 8,
+        "d": 6,
+        "date": 1785974400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 8,
+        "d": 6,
+        "date": 1785974400,
+        "status": 6,
+        "platform_name": "Mac"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 21,
+        "date": 1797811200,
+        "status": 6,
+        "platform_name": "Android"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 21,
+        "date": 1797811200,
+        "status": 6,
+        "platform_name": "iOS"
       }
     ]
   },
@@ -817,18 +915,18 @@
       49375
     ],
     "languages": [
-      "Chinese (Traditional)",
-      "Spanish (Spain)",
-      "Russian",
-      "Chinese (Simplified)",
+      "Italian",
       "French",
-      "Turkish",
-      "Japanese",
-      "Portuguese (Brazil)",
-      "German",
-      "Korean",
       "English",
-      "Italian"
+      "German",
+      "Chinese (Traditional)",
+      "Korean",
+      "Chinese (Simplified)",
+      "Russian",
+      "Japanese",
+      "Turkish",
+      "Portuguese (Brazil)",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
