@@ -40,11 +40,11 @@
       57256
     ],
     "languages": [
-      "Japanese",
-      "Korean",
-      "Chinese (Traditional)",
+      "English",
       "Chinese (Simplified)",
-      "English"
+      "Japanese",
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -95,14 +95,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Japanese",
+      "English",
       "Russian",
-      "Chinese (Simplified)",
       "Spanish (Spain)",
-      "French",
-      "Italian",
       "German",
-      "English"
+      "Chinese (Simplified)",
+      "Japanese",
+      "French",
+      "Italian"
     ],
     "release_dates": [
       {
@@ -210,34 +210,34 @@
       60323
     ],
     "languages": [
+      "German",
+      "Russian",
+      "Danish",
+      "Japanese",
+      "English (UK)",
+      "Arabic",
+      "English",
+      "Portuguese (Brazil)",
+      "Swedish",
+      "Spanish (Spain)",
       "Dutch",
+      "Chinese (Simplified)",
       "Polish",
+      "Ukrainian",
+      "Hebrew",
+      "Vietnamese",
+      "Norwegian",
       "Korean",
-      "Chinese (Traditional)",
+      "Turkish",
+      "French",
+      "Finnish",
+      "Czech",
+      "Portuguese (Portugal)",
+      "Spanish (Mexico)",
+      "Thai",
       "Hungarian",
       "Italian",
-      "Thai",
-      "Turkish",
-      "Czech",
-      "Spanish (Mexico)",
-      "Russian",
-      "Chinese (Simplified)",
-      "Vietnamese",
-      "Portuguese (Portugal)",
-      "Japanese",
-      "Arabic",
-      "Spanish (Spain)",
-      "Norwegian",
-      "German",
-      "Danish",
-      "Finnish",
-      "English (UK)",
-      "Hebrew",
-      "Ukrainian",
-      "French",
-      "Swedish",
-      "Portuguese (Brazil)",
-      "English"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -354,16 +354,16 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Japanese",
-      "Korean",
+      "English",
+      "Portuguese (Brazil)",
+      "German",
+      "Spanish (Spain)",
       "Russian",
       "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Spanish (Spain)",
+      "Japanese",
       "French",
-      "German",
-      "Portuguese (Brazil)",
-      "English"
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -486,10 +486,10 @@
       19546
     ],
     "languages": [
-      "Japanese",
       "English",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)"
+      "Chinese (Simplified)",
+      "Japanese",
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -550,20 +550,20 @@
       87407
     ],
     "languages": [
-      "Japanese",
-      "Polish",
-      "Korean",
+      "Turkish",
+      "English",
+      "Portuguese (Brazil)",
       "Russian",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
-      "Ukrainian",
       "Spanish (Spain)",
+      "German",
+      "Polish",
+      "Chinese (Simplified)",
+      "Ukrainian",
+      "Japanese",
       "French",
       "Italian",
-      "German",
-      "Turkish",
-      "Portuguese (Brazil)",
-      "English"
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -644,15 +644,15 @@
       5040
     ],
     "languages": [
-      "Japanese",
-      "Korean",
+      "English",
+      "Portuguese (Brazil)",
+      "German",
+      "Spanish (Spain)",
       "Russian",
       "Chinese (Simplified)",
-      "Spanish (Spain)",
+      "Japanese",
       "French",
-      "German",
-      "Portuguese (Brazil)",
-      "English"
+      "Korean"
     ],
     "release_dates": [
       {
@@ -748,18 +748,18 @@
       49375
     ],
     "languages": [
-      "Japanese",
-      "Korean",
+      "Turkish",
+      "English",
+      "Portuguese (Brazil)",
       "Russian",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)",
       "Spanish (Spain)",
+      "German",
+      "Chinese (Simplified)",
+      "Japanese",
       "French",
       "Italian",
-      "German",
-      "Turkish",
-      "Portuguese (Brazil)",
-      "English"
+      "Chinese (Traditional)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -815,6 +815,78 @@
         "date": 1797811200,
         "status": 6,
         "platform_name": "Xbox Series X|S"
+      }
+    ]
+  },
+  {
+    "id": 310784,
+    "name": "Grandpa High on Retro",
+    "cover": {
+      "id": 437487,
+      "image_id": "co9dkf"
+    },
+    "rating": null,
+    "first_release_date": 1738800000,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      6,
+      167
+    ],
+    "genres": [
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      31,
+      32
+    ],
+    "developers": [
+      "Ashnell Games"
+    ],
+    "developer_ids": [
+      64535
+    ],
+    "publishers": [
+      "Ashnell Games"
+    ],
+    "publisher_ids": [
+      64535
+    ],
+    "languages": [
+      "English",
+      "German",
+      "Spanish (Spain)",
+      "Japanese",
+      "French"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2025,
+        "m": 2,
+        "d": 6,
+        "date": 1738800000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 24,
+        "date": 1798070400,
+        "status": 6,
+        "platform_name": "PlayStation 5"
       }
     ]
   },
