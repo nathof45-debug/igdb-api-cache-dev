@@ -41,10 +41,10 @@
     ],
     "languages": [
       "Japanese",
-      "English",
-      "Chinese (Simplified)",
       "Korean",
-      "Chinese (Traditional)"
+      "English",
+      "Chinese (Traditional)",
+      "Chinese (Simplified)"
     ],
     "release_dates": [
       {
@@ -95,14 +95,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Spanish (Spain)",
-      "French",
-      "Russian",
-      "Japanese",
       "German",
-      "Italian",
+      "Japanese",
+      "French",
       "English",
-      "Chinese (Simplified)"
+      "Italian",
+      "Chinese (Simplified)",
+      "Russian",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -211,33 +211,33 @@
     ],
     "languages": [
       "French",
-      "Polish",
-      "Italian",
-      "English",
-      "Thai",
-      "Vietnamese",
-      "Arabic",
-      "Japanese",
-      "Chinese (Simplified)",
-      "Turkish",
-      "Danish",
-      "Hebrew",
-      "Spanish (Spain)",
-      "Russian",
-      "German",
-      "Dutch",
-      "Hungarian",
-      "Korean",
-      "Chinese (Traditional)",
-      "Czech",
       "Spanish (Mexico)",
-      "English (UK)",
-      "Ukrainian",
-      "Portuguese (Portugal)",
-      "Portuguese (Brazil)",
-      "Finnish",
+      "English",
+      "Japanese",
+      "Korean",
+      "Hebrew",
+      "Thai",
+      "Dutch",
+      "Swedish",
+      "German",
+      "Arabic",
+      "Italian",
+      "Spanish (Spain)",
+      "Polish",
       "Norwegian",
-      "Swedish"
+      "Turkish",
+      "Czech",
+      "Vietnamese",
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Danish",
+      "Hungarian",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Finnish",
+      "Russian",
+      "English (UK)",
+      "Ukrainian"
     ],
     "release_dates": [
       {
@@ -248,6 +248,51 @@
         "date": 1798070400,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 439212,
+    "name": "Mini Rogues",
+    "cover": {
+      "id": 656944,
+      "image_id": "coe2wg"
+    },
+    "rating": null,
+    "first_release_date": 1797984000,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      18
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Web browser"
+    ],
+    "platform_ids": [
+      82
+    ],
+    "genres": [
+      "Shooter"
+    ],
+    "genre_ids": [
+      5
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 23,
+        "date": 1797984000,
+        "status": 6,
+        "platform_name": "Web browser"
       }
     ]
   },
@@ -316,6 +361,73 @@
     ]
   },
   {
+    "id": 372813,
+    "name": "The Awakener: Battle Tendency",
+    "cover": {
+      "id": 559563,
+      "image_id": "cobzrf"
+    },
+    "rating": null,
+    "first_release_date": 1777939200,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      17
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      6,
+      167
+    ],
+    "genres": [
+      "Role-playing (RPG)"
+    ],
+    "genre_ids": [
+      12
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "Japanese",
+      "Korean",
+      "English",
+      "Chinese (Traditional)",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Russian",
+      "Turkish",
+      "Spanish (Spain)"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 28,
+        "date": 1798416000,
+        "status": 6,
+        "platform_name": "PlayStation 5"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 5,
+        "d": 5,
+        "date": 1777939200,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
     "id": 310784,
     "name": "Grandpa High on Retro",
     "cover": {
@@ -360,11 +472,11 @@
       64535
     ],
     "languages": [
-      "Spanish (Spain)",
-      "French",
-      "Japanese",
       "German",
-      "English"
+      "Japanese",
+      "French",
+      "English",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
