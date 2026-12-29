@@ -1,5 +1,77 @@
 [
   {
+    "id": 435429,
+    "name": "No More BzZz",
+    "cover": {
+      "id": 651116,
+      "image_id": "codyek"
+    },
+    "rating": null,
+    "first_release_date": 1798502400,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Simulator",
+      "Indie"
+    ],
+    "genre_ids": [
+      13,
+      32
+    ],
+    "developers": [
+      "STFGames"
+    ],
+    "developer_ids": [
+      62065
+    ],
+    "publishers": [
+      "STFGames"
+    ],
+    "publisher_ids": [
+      62065
+    ],
+    "languages": [
+      "Italian",
+      "Spanish (Spain)",
+      "Chinese (Traditional)",
+      "Portuguese (Portugal)",
+      "Finnish",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Danish",
+      "Norwegian",
+      "German",
+      "French",
+      "Japanese",
+      "Korean",
+      "Turkish",
+      "Chinese (Simplified)",
+      "English",
+      "Polish",
+      "Swedish"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 29,
+        "date": 1798502400,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
     "id": 439094,
     "name": "Tartarus Survivors",
     "cover": {
@@ -103,11 +175,11 @@
       57256
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "English",
       "Chinese (Traditional)",
+      "Japanese",
+      "Chinese (Simplified)",
       "Korean",
-      "Japanese"
+      "English"
     ],
     "release_dates": [
       {
@@ -158,14 +230,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Chinese (Simplified)",
-      "English",
       "Italian",
-      "German",
+      "Spanish (Spain)",
       "Russian",
+      "German",
       "French",
       "Japanese",
-      "Spanish (Spain)"
+      "Chinese (Simplified)",
+      "English"
     ],
     "release_dates": [
       {
@@ -273,34 +345,34 @@
       60323
     ],
     "languages": [
-      "English",
+      "Chinese (Traditional)",
+      "Russian",
       "Danish",
+      "Dutch",
       "German",
-      "French",
+      "Arabic",
+      "Korean",
       "Polish",
       "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Vietnamese",
+      "French",
       "Hebrew",
-      "Norwegian",
-      "Italian",
-      "Chinese (Traditional)",
-      "Spanish (Mexico)",
-      "Dutch",
       "Thai",
-      "Portuguese (Portugal)",
-      "Arabic",
-      "Ukrainian",
-      "English (UK)",
-      "Korean",
+      "Swedish",
+      "Vietnamese",
       "Finnish",
-      "Japanese",
-      "Russian",
+      "Spanish (Mexico)",
       "Czech",
+      "Chinese (Simplified)",
       "Turkish",
+      "Italian",
+      "Ukrainian",
+      "Portuguese (Portugal)",
+      "English (UK)",
       "Portuguese (Brazil)",
       "Hungarian",
-      "Swedish"
+      "Norwegian",
+      "Japanese",
+      "English"
     ],
     "release_dates": [
       {
@@ -360,66 +432,64 @@
     ]
   },
   {
-    "id": 433301,
-    "name": "Go Deep",
+    "id": 253599,
+    "name": "Overhours",
     "cover": {
-      "id": 647189,
-      "image_id": "codvdh"
+      "id": 623486,
+      "image_id": "codd32"
     },
     "rating": null,
-    "first_release_date": 1797897600,
-    "hypes": 2,
+    "first_release_date": 1794528000,
+    "hypes": 1,
     "status": null,
     "follows": null,
     "themes": [
-      33
+      1
     ],
     "pop_score": null,
     "platforms": [
-      "Meta Quest 2",
-      "Meta Quest 3"
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)"
     ],
     "platform_ids": [
-      386,
-      471
+      169,
+      6
     ],
     "genres": [
-      "Platform"
+      "Strategy",
+      "Indie",
+      "Visual Novel"
     ],
     "genre_ids": [
-      8
+      15,
+      32,
+      34
     ],
-    "developers": [
-      "Trass Games"
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "English"
     ],
-    "developer_ids": [
-      35857
-    ],
-    "publishers": [
-      "Trass Games"
-    ],
-    "publisher_ids": [
-      35857
-    ],
-    "languages": [],
     "release_dates": [
       {
         "category": 0,
         "y": 2026,
         "m": 12,
-        "d": 22,
-        "date": 1797897600,
+        "d": 29,
+        "date": 1798502400,
         "status": 6,
-        "platform_name": "Meta Quest 3"
+        "platform_name": "Xbox Series X|S"
       },
       {
         "category": 0,
         "y": 2026,
-        "m": 12,
-        "d": 22,
-        "date": 1797897600,
+        "m": 11,
+        "d": 13,
+        "date": 1794528000,
         "status": 6,
-        "platform_name": "Meta Quest 2"
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   },
@@ -459,15 +529,15 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Chinese (Simplified)",
-      "English",
-      "Chinese (Traditional)",
-      "Russian",
-      "Korean",
-      "Portuguese (Brazil)",
-      "Japanese",
       "Spanish (Spain)",
-      "Turkish"
+      "Chinese (Traditional)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Japanese",
+      "Chinese (Simplified)",
+      "Turkish",
+      "Korean",
+      "English"
     ],
     "release_dates": [
       {
@@ -487,6 +557,111 @@
         "date": 1777939200,
         "status": 6,
         "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 312187,
+    "name": "Ghost Keeper",
+    "cover": {
+      "id": 530120,
+      "image_id": "cobd1k"
+    },
+    "rating": null,
+    "first_release_date": 1784160000,
+    "hypes": 2,
+    "status": null,
+    "follows": null,
+    "themes": [
+      17
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "PC (Microsoft Windows)",
+      "PlayStation 5"
+    ],
+    "platform_ids": [
+      169,
+      6,
+      167
+    ],
+    "genres": [
+      "Strategy",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      15,
+      31,
+      32
+    ],
+    "developers": [
+      "Quest Craft"
+    ],
+    "developer_ids": [
+      81650
+    ],
+    "publishers": [
+      "Quest Craft",
+      "Gaming Factory"
+    ],
+    "publisher_ids": [
+      81650,
+      40412
+    ],
+    "languages": [
+      "Italian",
+      "Spanish (Spain)",
+      "Chinese (Traditional)",
+      "Portuguese (Portugal)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "German",
+      "French",
+      "Japanese",
+      "Chinese (Simplified)",
+      "Korean",
+      "Turkish",
+      "English",
+      "Polish"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 7,
+        "d": 16,
+        "date": 1784160000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 1,
+        "d": 28,
+        "date": 1769558400,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 29,
+        "date": 1798502400,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 8,
+        "date": 1796688000,
+        "status": 6,
+        "platform_name": "PlayStation 5"
       }
     ]
   },
@@ -535,11 +710,11 @@
       64535
     ],
     "languages": [
-      "English",
+      "Spanish (Spain)",
       "German",
       "French",
       "Japanese",
-      "Spanish (Spain)"
+      "English"
     ],
     "release_dates": [
       {
@@ -559,132 +734,6 @@
         "date": 1798070400,
         "status": 6,
         "platform_name": "PlayStation 5"
-      }
-    ]
-  },
-  {
-    "id": 134564,
-    "name": "Demon Turf",
-    "cover": {
-      "id": 524795,
-      "image_id": "cob8xn"
-    },
-    "rating": 79.915925982813,
-    "first_release_date": 1635984000,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      27
-    ],
-    "pop_score": null,
-    "platforms": [
-      "Xbox Series X|S",
-      "PlayStation 4",
-      "Nintendo Switch 2",
-      "PC (Microsoft Windows)",
-      "PlayStation 5",
-      "Xbox One",
-      "Nintendo Switch"
-    ],
-    "platform_ids": [
-      169,
-      48,
-      508,
-      6,
-      167,
-      49,
-      130
-    ],
-    "genres": [
-      "Platform",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      8,
-      31,
-      32
-    ],
-    "developers": [
-      "Fabraz"
-    ],
-    "developer_ids": [
-      12438
-    ],
-    "publishers": [
-      "Playtonic Friends"
-    ],
-    "publisher_ids": [
-      38269
-    ],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2021,
-        "m": 11,
-        "d": 4,
-        "date": 1635984000,
-        "status": 6,
-        "platform_name": "Nintendo Switch"
-      },
-      {
-        "category": 0,
-        "y": 2021,
-        "m": 11,
-        "d": 4,
-        "date": 1635984000,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2021,
-        "m": 11,
-        "d": 4,
-        "date": 1635984000,
-        "status": 6,
-        "platform_name": "PlayStation 4"
-      },
-      {
-        "category": 0,
-        "y": 2021,
-        "m": 11,
-        "d": 4,
-        "date": 1635984000,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      },
-      {
-        "category": 0,
-        "y": 2021,
-        "m": 11,
-        "d": 4,
-        "date": 1635984000,
-        "status": 6,
-        "platform_name": "Xbox One"
-      },
-      {
-        "category": 0,
-        "y": 2021,
-        "m": 11,
-        "d": 4,
-        "date": 1635984000,
-        "status": 6,
-        "platform_name": "Xbox Series X|S"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 22,
-        "date": 1797897600,
-        "status": 6,
-        "platform_name": "Nintendo Switch 2"
       }
     ]
   }

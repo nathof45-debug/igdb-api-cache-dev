@@ -46,31 +46,31 @@
       50533
     ],
     "languages": [
+      "Chinese (Traditional)",
+      "Russian",
       "Danish",
-      "English",
+      "Dutch",
       "German",
-      "French",
+      "Arabic",
+      "Korean",
       "Polish",
       "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Vietnamese",
-      "Norwegian",
-      "Italian",
-      "Chinese (Traditional)",
-      "Dutch",
+      "French",
       "Thai",
-      "Portuguese (Portugal)",
-      "Arabic",
-      "Ukrainian",
-      "Korean",
+      "Swedish",
+      "Vietnamese",
       "Finnish",
-      "Japanese",
-      "Russian",
       "Czech",
+      "Chinese (Simplified)",
       "Turkish",
+      "Italian",
+      "Portuguese (Portugal)",
+      "Ukrainian",
       "Portuguese (Brazil)",
+      "Norwegian",
       "Hungarian",
-      "Swedish"
+      "Japanese",
+      "English"
     ],
     "release_dates": [
       {
@@ -136,21 +136,21 @@
       49533
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "English",
-      "Portuguese (Portugal)",
       "Italian",
-      "Ukrainian",
-      "Chinese (Traditional)",
-      "German",
-      "Russian",
-      "French",
-      "Korean",
-      "Portuguese (Brazil)",
-      "Polish",
-      "Japanese",
       "Spanish (Spain)",
-      "Turkish"
+      "Portuguese (Portugal)",
+      "Chinese (Traditional)",
+      "Ukrainian",
+      "Russian",
+      "Portuguese (Brazil)",
+      "German",
+      "French",
+      "Japanese",
+      "Chinese (Simplified)",
+      "Korean",
+      "Turkish",
+      "English",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -231,20 +231,20 @@
       64808
     ],
     "languages": [
-      "Chinese (Simplified)",
-      "English",
       "Italian",
+      "Spanish (Spain)",
       "Portuguese (Portugal)",
       "Chinese (Traditional)",
+      "Portuguese (Brazil)",
+      "Spanish (Mexico)",
       "German",
       "French",
-      "Spanish (Mexico)",
-      "Korean",
-      "Portuguese (Brazil)",
-      "Polish",
       "Japanese",
-      "Spanish (Spain)",
-      "Turkish"
+      "Korean",
+      "Chinese (Simplified)",
+      "Turkish",
+      "English",
+      "Polish"
     ],
     "release_dates": [
       {
@@ -282,6 +282,106 @@
         "date": 1799280000,
         "status": 6,
         "platform_name": "Xbox Series X|S"
+      }
+    ]
+  },
+  {
+    "id": 340741,
+    "name": "Ember & Blade",
+    "cover": {
+      "id": 649236,
+      "image_id": "codwyc"
+    },
+    "rating": null,
+    "first_release_date": null,
+    "hypes": 8,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      21,
+      31,
+      43
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)",
+      "PlayStation 5",
+      "Mac"
+    ],
+    "platform_ids": [
+      3,
+      6,
+      167,
+      14
+    ],
+    "genres": [
+      "Role-playing (RPG)"
+    ],
+    "genre_ids": [
+      12
+    ],
+    "developers": [
+      "Line Games"
+    ],
+    "developer_ids": [
+      20422
+    ],
+    "publishers": [
+      "Line Games"
+    ],
+    "publisher_ids": [
+      20422
+    ],
+    "languages": [
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "German",
+      "French",
+      "Japanese",
+      "Arabic",
+      "Chinese (Simplified)",
+      "Korean",
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "date": 1799366400,
+        "status": 3,
+        "platform_name": "Linux"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "date": 1799366400,
+        "status": 3,
+        "platform_name": "Mac"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 8,
+        "date": 1799366400,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 7,
+        "y": null,
+        "m": null,
+        "d": null,
+        "date": null,
+        "status": 6,
+        "platform_name": "PlayStation 5"
       }
     ]
   }
