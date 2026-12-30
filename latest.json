@@ -50,14 +50,14 @@
       58784
     ],
     "languages": [
-      "German",
-      "English",
-      "Portuguese (Brazil)",
-      "Spanish (Mexico)",
-      "Chinese (Simplified)",
       "Spanish (Spain)",
       "Japanese",
-      "Korean"
+      "Korean",
+      "German",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "English",
+      "Spanish (Mexico)"
     ],
     "release_dates": [
       {
@@ -121,24 +121,24 @@
       62065
     ],
     "languages": [
+      "Italian",
+      "Spanish (Spain)",
+      "Portuguese (Portugal)",
       "Norwegian",
       "Swedish",
-      "English",
-      "German",
-      "Portuguese (Portugal)",
-      "French",
-      "Italian",
-      "Polish",
-      "Portuguese (Brazil)",
-      "Danish",
-      "Chinese (Traditional)",
-      "Finnish",
-      "Turkish",
-      "Chinese (Simplified)",
-      "Spanish (Spain)",
-      "Russian",
       "Japanese",
-      "Korean"
+      "Chinese (Traditional)",
+      "Korean",
+      "Polish",
+      "French",
+      "Russian",
+      "German",
+      "Finnish",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Turkish",
+      "English",
+      "Danish"
     ],
     "release_dates": [
       {
@@ -216,6 +216,64 @@
     ]
   },
   {
+    "id": 381353,
+    "name": "Brink of Broken",
+    "cover": {
+      "id": 514306,
+      "image_id": "cob0ua"
+    },
+    "rating": null,
+    "first_release_date": 1798416000,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": null,
+    "platforms": [
+      "Linux",
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      3,
+      6
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      32
+    ],
+    "developers": [],
+    "developer_ids": [],
+    "publishers": [],
+    "publisher_ids": [],
+    "languages": [
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 28,
+        "date": 1798416000,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 28,
+        "date": 1798416000,
+        "status": 6,
+        "platform_name": "Linux"
+      }
+    ]
+  },
+  {
     "id": 434691,
     "name": "Kanade Escape",
     "cover": {
@@ -256,11 +314,11 @@
       57256
     ],
     "languages": [
-      "English",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)",
       "Japanese",
-      "Korean"
+      "Chinese (Traditional)",
+      "Korean",
+      "Chinese (Simplified)",
+      "English"
     ],
     "release_dates": [
       {
@@ -311,14 +369,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "English",
-      "German",
-      "French",
       "Italian",
-      "Chinese (Simplified)",
       "Spanish (Spain)",
+      "Japanese",
+      "French",
       "Russian",
-      "Japanese"
+      "German",
+      "Chinese (Simplified)",
+      "English"
     ],
     "release_dates": [
       {
@@ -328,6 +386,61 @@
         "d": 25,
         "date": 1798156800,
         "status": 3,
+        "platform_name": "PC (Microsoft Windows)"
+      }
+    ]
+  },
+  {
+    "id": 436376,
+    "name": "Sovereign",
+    "cover": {
+      "id": 652614,
+      "image_id": "codzk6"
+    },
+    "rating": null,
+    "first_release_date": 1798070400,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      17
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Strategy",
+      "Card & Board Game"
+    ],
+    "genre_ids": [
+      15,
+      35
+    ],
+    "developers": [
+      "Teragon Studios"
+    ],
+    "developer_ids": [
+      72358
+    ],
+    "publishers": [
+      "Teragon Studios"
+    ],
+    "publisher_ids": [
+      72358
+    ],
+    "languages": [],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 24,
+        "date": 1798070400,
+        "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -426,34 +539,34 @@
       60323
     ],
     "languages": [
-      "Swedish",
-      "English",
-      "Arabic",
-      "Turkish",
-      "Spanish (Spain)",
-      "French",
-      "Italian",
-      "Portuguese (Brazil)",
-      "Chinese (Traditional)",
-      "Chinese (Simplified)",
-      "Hungarian",
-      "Hebrew",
-      "Dutch",
-      "Korean",
-      "Czech",
-      "Norwegian",
-      "German",
-      "Portuguese (Portugal)",
-      "Polish",
-      "English (UK)",
-      "Vietnamese",
-      "Spanish (Mexico)",
-      "Danish",
-      "Finnish",
-      "Russian",
-      "Japanese",
       "Ukrainian",
-      "Thai"
+      "Turkish",
+      "Spanish (Mexico)",
+      "Hungarian",
+      "Spanish (Spain)",
+      "Portuguese (Portugal)",
+      "Swedish",
+      "Korean",
+      "French",
+      "Dutch",
+      "Finnish",
+      "Danish",
+      "Hebrew",
+      "Thai",
+      "Arabic",
+      "Italian",
+      "Vietnamese",
+      "Norwegian",
+      "Russian",
+      "German",
+      "Chinese (Simplified)",
+      "Czech",
+      "English (UK)",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Polish",
+      "Portuguese (Brazil)",
+      "English"
     ],
     "release_dates": [
       {
@@ -586,22 +699,22 @@
       85305
     ],
     "languages": [
-      "German",
-      "English",
-      "Portuguese (Brazil)",
-      "French",
       "Italian",
-      "Polish",
-      "Dutch",
-      "Arabic",
-      "Chinese (Traditional)",
-      "Turkish",
-      "Chinese (Simplified)",
       "Spanish (Spain)",
-      "Russian",
-      "Japanese",
       "Ukrainian",
-      "Korean"
+      "Japanese",
+      "Polish",
+      "Korean",
+      "Chinese (Traditional)",
+      "French",
+      "Russian",
+      "German",
+      "Portuguese (Brazil)",
+      "Chinese (Simplified)",
+      "Dutch",
+      "Turkish",
+      "English",
+      "Arabic"
     ],
     "release_dates": [
       {
@@ -770,15 +883,15 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "English",
-      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Japanese",
       "Chinese (Traditional)",
+      "Korean",
+      "Russian",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Turkish",
-      "Spanish (Spain)",
-      "Russian",
-      "Japanese",
-      "Korean"
+      "English"
     ],
     "release_dates": [
       {
@@ -852,20 +965,20 @@
       40412
     ],
     "languages": [
-      "English",
-      "Portuguese (Portugal)",
-      "German",
-      "French",
       "Italian",
-      "Polish",
-      "Portuguese (Brazil)",
+      "Spanish (Spain)",
+      "Portuguese (Portugal)",
+      "Japanese",
       "Chinese (Traditional)",
+      "Korean",
+      "Polish",
+      "French",
+      "Russian",
+      "German",
+      "Portuguese (Brazil)",
       "Chinese (Simplified)",
       "Turkish",
-      "Spanish (Spain)",
-      "Russian",
-      "Japanese",
-      "Korean"
+      "English"
     ],
     "release_dates": [
       {
@@ -951,11 +1064,11 @@
       64535
     ],
     "languages": [
-      "German",
-      "English",
-      "French",
       "Spanish (Spain)",
-      "Japanese"
+      "Japanese",
+      "French",
+      "German",
+      "English"
     ],
     "release_dates": [
       {
