@@ -50,14 +50,14 @@
       58784
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
       "Chinese (Simplified)",
       "Spanish (Mexico)",
+      "Korean",
+      "Japanese",
+      "German",
+      "Spanish (Spain)",
       "English",
-      "German"
+      "Portuguese (Brazil)"
     ],
     "release_dates": [
       {
@@ -121,25 +121,25 @@
       62065
     ],
     "languages": [
-      "Swedish",
-      "Japanese",
-      "Portuguese (Portugal)",
-      "Polish",
-      "German",
-      "Finnish",
-      "Chinese (Traditional)",
-      "Portuguese (Brazil)",
-      "English",
-      "Norwegian",
-      "Spanish (Spain)",
-      "Korean",
-      "French",
-      "Russian",
-      "Danish",
-      "Turkish",
       "Italian",
+      "German",
+      "Portuguese (Brazil)",
+      "Spanish (Mexico)",
+      "Danish",
+      "Russian",
+      "Polish",
+      "Portuguese (Portugal)",
+      "Korean",
+      "Japanese",
+      "Chinese (Traditional)",
+      "English",
+      "Swedish",
+      "Norwegian",
+      "Turkish",
       "Chinese (Simplified)",
-      "Spanish (Mexico)"
+      "Finnish",
+      "Spanish (Spain)",
+      "French"
     ],
     "release_dates": [
       {
@@ -312,15 +312,15 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Italian",
       "Portuguese (Portugal)",
       "Spanish (Mexico)",
-      "French",
-      "Polish",
       "Russian",
+      "Italian",
+      "German",
       "English",
       "Turkish",
-      "German"
+      "Polish",
+      "French"
     ],
     "release_dates": [
       {
@@ -379,14 +379,14 @@
       83212
     ],
     "languages": [
-      "Italian",
-      "Spanish (Spain)",
-      "Japanese",
-      "French",
       "Russian",
+      "Italian",
+      "Japanese",
+      "German",
+      "Spanish (Spain)",
       "English",
       "Turkish",
-      "German"
+      "French"
     ],
     "release_dates": [
       {
@@ -498,10 +498,10 @@
       57256
     ],
     "languages": [
-      "Chinese (Traditional)",
-      "Japanese",
-      "Korean",
       "Chinese (Simplified)",
+      "Korean",
+      "Japanese",
+      "Chinese (Traditional)",
       "English"
     ],
     "release_dates": [
@@ -553,14 +553,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Spanish (Spain)",
+      "Chinese (Simplified)",
+      "Russian",
       "Italian",
       "Japanese",
-      "Chinese (Simplified)",
-      "French",
-      "Russian",
+      "German",
+      "Spanish (Spain)",
       "English",
-      "German"
+      "French"
     ],
     "release_dates": [
       {
@@ -693,22 +693,22 @@
       85305
     ],
     "languages": [
-      "Dutch",
-      "Portuguese (Brazil)",
-      "Italian",
-      "Spanish (Spain)",
-      "Chinese (Traditional)",
-      "Japanese",
-      "Korean",
       "Chinese (Simplified)",
-      "French",
-      "Polish",
+      "Dutch",
       "Russian",
+      "Italian",
+      "Korean",
+      "Japanese",
+      "Chinese (Traditional)",
       "Ukrainian",
-      "English",
-      "Turkish",
+      "German",
+      "Spanish (Spain)",
       "Arabic",
-      "German"
+      "English",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "Polish",
+      "French"
     ],
     "release_dates": [
       {
@@ -878,20 +878,20 @@
       38267
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Italian",
-      "Spanish (Spain)",
-      "Japanese",
-      "Korean",
       "Chinese (Simplified)",
-      "French",
-      "Polish",
       "Spanish (Mexico)",
       "Russian",
-      "English",
+      "Italian",
+      "Korean",
+      "Japanese",
       "Ukrainian",
+      "German",
+      "Spanish (Spain)",
+      "English",
+      "Portuguese (Brazil)",
       "Turkish",
-      "German"
+      "Polish",
+      "French"
     ],
     "release_dates": [
       {
@@ -961,18 +961,18 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Chinese (Traditional)",
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
-      "Japanese",
-      "Korean",
       "Chinese (Simplified)",
-      "French",
       "Spanish (Mexico)",
       "Russian",
+      "Korean",
+      "Japanese",
+      "Chinese (Traditional)",
+      "German",
+      "Spanish (Spain)",
       "English",
+      "Portuguese (Brazil)",
       "Turkish",
-      "German"
+      "French"
     ],
     "release_dates": [
       {
@@ -1046,20 +1046,20 @@
       40412
     ],
     "languages": [
-      "Chinese (Traditional)",
-      "Italian",
-      "Spanish (Spain)",
-      "Portuguese (Brazil)",
-      "Japanese",
-      "Korean",
       "Chinese (Simplified)",
-      "French",
-      "Polish",
       "Portuguese (Portugal)",
       "Russian",
+      "Italian",
+      "Korean",
+      "Japanese",
+      "Chinese (Traditional)",
+      "German",
+      "Spanish (Spain)",
       "English",
+      "Portuguese (Brazil)",
       "Turkish",
-      "German"
+      "Polish",
+      "French"
     ],
     "release_dates": [
       {
@@ -1097,6 +1097,103 @@
         "date": 1796688000,
         "status": 6,
         "platform_name": "PlayStation 5"
+      }
+    ]
+  },
+  {
+    "id": 142964,
+    "name": "Minigame Madness",
+    "cover": {
+      "id": 130499,
+      "image_id": "co2soz"
+    },
+    "rating": null,
+    "first_release_date": 1798156800,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1,
+      27,
+      33,
+      35,
+      40
+    ],
+    "pop_score": null,
+    "platforms": [
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      6
+    ],
+    "genres": [
+      "Shooter",
+      "Platform",
+      "Simulator",
+      "Strategy",
+      "Quiz/Trivia",
+      "Indie",
+      "Arcade"
+    ],
+    "genre_ids": [
+      5,
+      8,
+      13,
+      15,
+      26,
+      32,
+      33
+    ],
+    "developers": [
+      "Chaotic Entertainment"
+    ],
+    "developer_ids": [
+      31522
+    ],
+    "publishers": [
+      "Chaotic Entertainment"
+    ],
+    "publisher_ids": [
+      31522
+    ],
+    "languages": [
+      "Portuguese (Portugal)",
+      "Chinese (Simplified)",
+      "Dutch",
+      "Russian",
+      "Korean",
+      "Vietnamese",
+      "Italian",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Ukrainian",
+      "German",
+      "Spanish (Spain)",
+      "English",
+      "Swedish",
+      "Portuguese (Brazil)",
+      "Turkish",
+      "Polish",
+      "French"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2023,
+        "m": 11,
+        "d": 13,
+        "date": 1699833600,
+        "status": 3,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2026,
+        "m": 12,
+        "d": 25,
+        "date": 1798156800,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   }
