@@ -50,14 +50,14 @@
       58784
     ],
     "languages": [
+      "German",
       "Spanish (Spain)",
       "English",
       "Portuguese (Brazil)",
-      "German",
       "Spanish (Mexico)",
       "Chinese (Simplified)",
-      "Japanese",
-      "Korean"
+      "Korean",
+      "Japanese"
     ],
     "release_dates": [
       {
@@ -121,25 +121,25 @@
       62065
     ],
     "languages": [
-      "English",
-      "German",
-      "Chinese (Traditional)",
-      "Turkish",
-      "Chinese (Simplified)",
-      "Norwegian",
-      "Italian",
-      "Spanish (Spain)",
-      "Polish",
-      "Spanish (Mexico)",
-      "Korean",
-      "Portuguese (Portugal)",
-      "Swedish",
-      "Finnish",
-      "Portuguese (Brazil)",
       "French",
-      "Danish",
+      "Portuguese (Brazil)",
+      "Polish",
+      "Chinese (Traditional)",
+      "Swedish",
+      "Spanish (Mexico)",
+      "Chinese (Simplified)",
       "Russian",
-      "Japanese"
+      "German",
+      "Spanish (Spain)",
+      "Turkish",
+      "Portuguese (Portugal)",
+      "Danish",
+      "Finnish",
+      "English",
+      "Italian",
+      "Korean",
+      "Japanese",
+      "Norwegian"
     ],
     "release_dates": [
       {
@@ -312,15 +312,15 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "English",
-      "Polish",
       "German",
       "Turkish",
-      "Russian",
-      "Spanish (Mexico)",
+      "English",
+      "Portuguese (Portugal)",
       "French",
+      "Spanish (Mexico)",
+      "Polish",
       "Italian",
-      "Portuguese (Portugal)"
+      "Russian"
     ],
     "release_dates": [
       {
@@ -379,14 +379,14 @@
       83212
     ],
     "languages": [
-      "Spanish (Spain)",
-      "English",
       "German",
+      "Spanish (Spain)",
       "Turkish",
-      "Russian",
+      "English",
       "French",
       "Italian",
-      "Japanese"
+      "Japanese",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -499,10 +499,10 @@
     ],
     "languages": [
       "English",
-      "Chinese (Traditional)",
       "Chinese (Simplified)",
+      "Korean",
       "Japanese",
-      "Korean"
+      "Chinese (Traditional)"
     ],
     "release_dates": [
       {
@@ -553,14 +553,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
+      "German",
       "Spanish (Spain)",
       "English",
-      "German",
-      "Russian",
-      "Chinese (Simplified)",
       "French",
+      "Chinese (Simplified)",
       "Italian",
-      "Japanese"
+      "Japanese",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -570,196 +570,6 @@
         "d": 25,
         "date": 1798156800,
         "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 436376,
-    "name": "Sovereign",
-    "cover": {
-      "id": 652614,
-      "image_id": "codzk6"
-    },
-    "rating": null,
-    "first_release_date": 1798070400,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      17
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Strategy",
-      "Card & Board Game"
-    ],
-    "genre_ids": [
-      15,
-      35
-    ],
-    "developers": [
-      "Teragon Studios"
-    ],
-    "developer_ids": [
-      72358
-    ],
-    "publishers": [
-      "Teragon Studios"
-    ],
-    "publisher_ids": [
-      72358
-    ],
-    "languages": [],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 24,
-        "date": 1798070400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 401493,
-    "name": "Dendron 64",
-    "cover": {
-      "id": 589296,
-      "image_id": "cocmpc"
-    },
-    "rating": null,
-    "first_release_date": 1798070400,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      19,
-      44
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Platform",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      8,
-      31,
-      32
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "English"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 24,
-        "date": 1798070400,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 325265,
-    "name": "Christmas Bazaar: Manager Simulator",
-    "cover": {
-      "id": 625416,
-      "image_id": "codeko"
-    },
-    "rating": null,
-    "first_release_date": 1798070400,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      28,
-      33
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Simulator"
-    ],
-    "genre_ids": [
-      13
-    ],
-    "developers": [
-      "GV Solutions"
-    ],
-    "developer_ids": [
-      60323
-    ],
-    "publishers": [
-      "GV Solutions"
-    ],
-    "publisher_ids": [
-      60323
-    ],
-    "languages": [
-      "Arabic",
-      "English",
-      "Hungarian",
-      "German",
-      "Thai",
-      "Chinese (Traditional)",
-      "Turkish",
-      "Chinese (Simplified)",
-      "Norwegian",
-      "Italian",
-      "Czech",
-      "Spanish (Spain)",
-      "Polish",
-      "Spanish (Mexico)",
-      "Korean",
-      "Ukrainian",
-      "Portuguese (Portugal)",
-      "Hebrew",
-      "Swedish",
-      "Finnish",
-      "Portuguese (Brazil)",
-      "Vietnamese",
-      "French",
-      "Danish",
-      "Russian",
-      "English (UK)",
-      "Japanese",
-      "Dutch"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 24,
-        "date": 1798070400,
-        "status": 6,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -883,21 +693,21 @@
       85305
     ],
     "languages": [
-      "Arabic",
-      "Spanish (Spain)",
-      "English",
-      "Polish",
-      "Portuguese (Brazil)",
       "German",
-      "Chinese (Traditional)",
+      "Spanish (Spain)",
       "Turkish",
-      "Russian",
-      "Chinese (Simplified)",
       "French",
-      "Italian",
-      "Japanese",
+      "English",
+      "Portuguese (Brazil)",
       "Dutch",
+      "Polish",
+      "Arabic",
+      "Chinese (Simplified)",
+      "Italian",
       "Korean",
+      "Japanese",
+      "Chinese (Traditional)",
+      "Russian",
       "Ukrainian"
     ],
     "release_dates": [
@@ -1068,19 +878,19 @@
       38267
     ],
     "languages": [
-      "Spanish (Spain)",
-      "English",
-      "Polish",
-      "Portuguese (Brazil)",
       "German",
+      "Spanish (Spain)",
       "Turkish",
-      "Russian",
-      "Spanish (Mexico)",
-      "Chinese (Simplified)",
+      "English",
       "French",
+      "Portuguese (Brazil)",
+      "Spanish (Mexico)",
+      "Polish",
+      "Chinese (Simplified)",
       "Italian",
-      "Japanese",
       "Korean",
+      "Japanese",
+      "Russian",
       "Ukrainian"
     ],
     "release_dates": [
@@ -1151,18 +961,18 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Spanish (Spain)",
-      "English",
-      "Portuguese (Brazil)",
       "German",
-      "Chinese (Traditional)",
+      "Spanish (Spain)",
       "Turkish",
-      "Russian",
+      "English",
+      "French",
+      "Portuguese (Brazil)",
       "Spanish (Mexico)",
       "Chinese (Simplified)",
-      "French",
+      "Korean",
       "Japanese",
-      "Korean"
+      "Chinese (Traditional)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -1236,20 +1046,20 @@
       40412
     ],
     "languages": [
-      "Spanish (Spain)",
-      "English",
-      "Polish",
-      "Portuguese (Brazil)",
       "German",
-      "Chinese (Traditional)",
+      "Spanish (Spain)",
       "Turkish",
-      "Russian",
-      "Chinese (Simplified)",
+      "English",
       "French",
+      "Portuguese (Portugal)",
+      "Portuguese (Brazil)",
+      "Polish",
+      "Chinese (Simplified)",
       "Italian",
-      "Japanese",
       "Korean",
-      "Portuguese (Portugal)"
+      "Japanese",
+      "Chinese (Traditional)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -1285,78 +1095,6 @@
         "m": 12,
         "d": 8,
         "date": 1796688000,
-        "status": 6,
-        "platform_name": "PlayStation 5"
-      }
-    ]
-  },
-  {
-    "id": 310784,
-    "name": "Grandpa High on Retro",
-    "cover": {
-      "id": 437487,
-      "image_id": "co9dkf"
-    },
-    "rating": null,
-    "first_release_date": 1738800000,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)",
-      "PlayStation 5"
-    ],
-    "platform_ids": [
-      6,
-      167
-    ],
-    "genres": [
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      31,
-      32
-    ],
-    "developers": [
-      "Ashnell Games"
-    ],
-    "developer_ids": [
-      64535
-    ],
-    "publishers": [
-      "Ashnell Games"
-    ],
-    "publisher_ids": [
-      64535
-    ],
-    "languages": [
-      "Spanish (Spain)",
-      "English",
-      "German",
-      "French",
-      "Japanese"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2025,
-        "m": 2,
-        "d": 6,
-        "date": 1738800000,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 24,
-        "date": 1798070400,
         "status": 6,
         "platform_name": "PlayStation 5"
       }
