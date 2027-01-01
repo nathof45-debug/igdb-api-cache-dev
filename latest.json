@@ -1,5 +1,73 @@
 [
   {
+    "id": 440207,
+    "name": "Pebble Piper",
+    "cover": {
+      "id": 658544,
+      "image_id": "coe44w"
+    },
+    "rating": null,
+    "first_release_date": 1798761600,
+    "hypes": 1,
+    "status": null,
+    "follows": null,
+    "themes": [],
+    "pop_score": null,
+    "platforms": [
+      "Web browser",
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      82,
+      6
+    ],
+    "genres": [
+      "Puzzle",
+      "Adventure",
+      "Indie"
+    ],
+    "genre_ids": [
+      9,
+      31,
+      32
+    ],
+    "developers": [
+      "Harshitkrhere"
+    ],
+    "developer_ids": [
+      88948
+    ],
+    "publishers": [
+      "Harshitkrhere"
+    ],
+    "publisher_ids": [
+      88948
+    ],
+    "languages": [
+      "English"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 1,
+        "date": 1798761600,
+        "status": 6,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 1,
+        "date": 1798761600,
+        "status": null,
+        "platform_name": "Web browser"
+      }
+    ]
+  },
+  {
     "id": 343434,
     "name": "DineInn",
     "cover": {
@@ -50,14 +118,14 @@
       58784
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "English",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Spanish (Mexico)",
       "Japanese",
-      "Korean",
-      "German"
+      "English",
+      "German",
+      "Chinese (Simplified)",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -121,25 +189,25 @@
       62065
     ],
     "languages": [
-      "English",
-      "Chinese (Simplified)",
-      "Spanish (Mexico)",
-      "German",
-      "Chinese (Traditional)",
-      "Russian",
-      "French",
-      "Portuguese (Brazil)",
-      "Spanish (Spain)",
-      "Swedish",
-      "Korean",
       "Portuguese (Portugal)",
-      "Danish",
+      "Chinese (Simplified)",
+      "French",
       "Polish",
-      "Finnish",
-      "Japanese",
       "Italian",
-      "Norwegian",
-      "Turkish"
+      "Chinese (Traditional)",
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Korean",
+      "Finnish",
+      "Danish",
+      "Turkish",
+      "Swedish",
+      "Russian",
+      "Japanese",
+      "German",
+      "English",
+      "Spanish (Mexico)",
+      "Norwegian"
     ],
     "release_dates": [
       {
@@ -312,14 +380,14 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Polish",
       "English",
-      "Spanish (Mexico)",
-      "French",
-      "Italian",
       "Turkish",
       "Portuguese (Portugal)",
       "German",
+      "French",
+      "Polish",
+      "Spanish (Mexico)",
+      "Italian",
       "Russian"
     ],
     "release_dates": [
@@ -379,14 +447,14 @@
       83212
     ],
     "languages": [
-      "English",
-      "Spanish (Spain)",
-      "Russian",
-      "French",
       "Japanese",
-      "Italian",
+      "English",
+      "Turkish",
       "German",
-      "Turkish"
+      "French",
+      "Italian",
+      "Spanish (Spain)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -453,123 +521,6 @@
         "d": 26,
         "date": 1798243200,
         "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 434691,
-    "name": "Kanade Escape",
-    "cover": {
-      "id": 650152,
-      "image_id": "codxns"
-    },
-    "rating": null,
-    "first_release_date": 1798156800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      17
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Role-playing (RPG)"
-    ],
-    "genre_ids": [
-      12
-    ],
-    "developers": [
-      "Tozicode"
-    ],
-    "developer_ids": [
-      86839
-    ],
-    "publishers": [
-      "Saikey Studios"
-    ],
-    "publisher_ids": [
-      57256
-    ],
-    "languages": [
-      "English",
-      "Chinese (Simplified)",
-      "Japanese",
-      "Korean",
-      "Chinese (Traditional)"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 25,
-        "date": 1798156800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
-      }
-    ]
-  },
-  {
-    "id": 401139,
-    "name": "Null",
-    "cover": {
-      "id": 562059,
-      "image_id": "coc1or"
-    },
-    "rating": null,
-    "first_release_date": 1798156800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      19
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Puzzle",
-      "Adventure",
-      "Indie"
-    ],
-    "genre_ids": [
-      9,
-      31,
-      32
-    ],
-    "developers": [],
-    "developer_ids": [],
-    "publishers": [],
-    "publisher_ids": [],
-    "languages": [
-      "English",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "French",
-      "Japanese",
-      "Italian",
-      "German",
-      "Russian"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 25,
-        "date": 1798156800,
-        "status": 3,
         "platform_name": "PC (Microsoft Windows)"
       }
     ]
@@ -693,22 +644,22 @@
       85305
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Polish",
-      "Arabic",
-      "Ukrainian",
-      "Dutch",
-      "Spanish (Spain)",
+      "Japanese",
       "English",
+      "Turkish",
+      "Korean",
+      "German",
+      "Arabic",
       "Chinese (Simplified)",
       "French",
-      "Japanese",
+      "Polish",
+      "Spanish (Spain)",
       "Italian",
-      "Korean",
-      "Turkish",
-      "German",
       "Chinese (Traditional)",
-      "Russian"
+      "Portuguese (Brazil)",
+      "Russian",
+      "Ukrainian",
+      "Dutch"
     ],
     "release_dates": [
       {
@@ -878,20 +829,20 @@
       38267
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Polish",
-      "Ukrainian",
-      "English",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Spanish (Mexico)",
-      "French",
       "Japanese",
-      "Italian",
-      "Korean",
-      "German",
+      "English",
       "Turkish",
-      "Russian"
+      "German",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Italian",
+      "Spanish (Spain)",
+      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Korean",
+      "Ukrainian"
     ],
     "release_dates": [
       {
@@ -961,18 +912,18 @@
     "publishers": [],
     "publisher_ids": [],
     "languages": [
-      "Portuguese (Brazil)",
-      "English",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Spanish (Mexico)",
-      "French",
       "Japanese",
-      "Korean",
+      "English",
       "Turkish",
       "German",
+      "Chinese (Simplified)",
+      "French",
+      "Spanish (Spain)",
       "Chinese (Traditional)",
-      "Russian"
+      "Spanish (Mexico)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -1046,20 +997,20 @@
       40412
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Polish",
-      "English",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "French",
       "Japanese",
-      "Italian",
-      "Korean",
+      "English",
       "Turkish",
       "Portuguese (Portugal)",
       "German",
+      "Chinese (Simplified)",
+      "French",
+      "Polish",
+      "Italian",
       "Chinese (Traditional)",
-      "Russian"
+      "Spanish (Spain)",
+      "Portuguese (Brazil)",
+      "Russian",
+      "Korean"
     ],
     "release_dates": [
       {
@@ -1097,103 +1048,6 @@
         "date": 1796688000,
         "status": 6,
         "platform_name": "PlayStation 5"
-      }
-    ]
-  },
-  {
-    "id": 142964,
-    "name": "Minigame Madness",
-    "cover": {
-      "id": 130499,
-      "image_id": "co2soz"
-    },
-    "rating": null,
-    "first_release_date": 1798156800,
-    "hypes": 1,
-    "status": null,
-    "follows": null,
-    "themes": [
-      1,
-      27,
-      33,
-      35,
-      40
-    ],
-    "pop_score": null,
-    "platforms": [
-      "PC (Microsoft Windows)"
-    ],
-    "platform_ids": [
-      6
-    ],
-    "genres": [
-      "Shooter",
-      "Platform",
-      "Simulator",
-      "Strategy",
-      "Quiz/Trivia",
-      "Indie",
-      "Arcade"
-    ],
-    "genre_ids": [
-      5,
-      8,
-      13,
-      15,
-      26,
-      32,
-      33
-    ],
-    "developers": [
-      "Chaotic Entertainment"
-    ],
-    "developer_ids": [
-      31522
-    ],
-    "publishers": [
-      "Chaotic Entertainment"
-    ],
-    "publisher_ids": [
-      31522
-    ],
-    "languages": [
-      "Portuguese (Brazil)",
-      "Polish",
-      "Ukrainian",
-      "Dutch",
-      "English",
-      "Swedish",
-      "Spanish (Spain)",
-      "Chinese (Simplified)",
-      "Vietnamese",
-      "French",
-      "Japanese",
-      "Italian",
-      "Korean",
-      "German",
-      "Portuguese (Portugal)",
-      "Turkish",
-      "Chinese (Traditional)",
-      "Russian"
-    ],
-    "release_dates": [
-      {
-        "category": 0,
-        "y": 2023,
-        "m": 11,
-        "d": 13,
-        "date": 1699833600,
-        "status": 3,
-        "platform_name": "PC (Microsoft Windows)"
-      },
-      {
-        "category": 0,
-        "y": 2026,
-        "m": 12,
-        "d": 25,
-        "date": 1798156800,
-        "status": 6,
-        "platform_name": "PC (Microsoft Windows)"
       }
     ]
   }
