@@ -46,31 +46,31 @@
       50533
     ],
     "languages": [
-      "Korean",
-      "Czech",
-      "Russian",
-      "Turkish",
-      "English",
-      "Spanish (Spain)",
-      "Hungarian",
-      "Swedish",
-      "Japanese",
-      "Vietnamese",
-      "German",
-      "Polish",
-      "Danish",
-      "Ukrainian",
-      "French",
-      "Thai",
-      "Dutch",
-      "Italian",
-      "Portuguese (Brazil)",
-      "Chinese (Simplified)",
       "Chinese (Traditional)",
-      "Portuguese (Portugal)",
+      "Ukrainian",
+      "Japanese",
       "Arabic",
+      "Dutch",
+      "Norwegian",
+      "Czech",
+      "Hungarian",
+      "French",
+      "Italian",
+      "Thai",
+      "Russian",
+      "Polish",
+      "Turkish",
+      "Portuguese (Brazil)",
+      "Vietnamese",
+      "Korean",
+      "Portuguese (Portugal)",
+      "Danish",
+      "Chinese (Simplified)",
+      "Swedish",
       "Finnish",
-      "Norwegian"
+      "German",
+      "English",
+      "Spanish (Spain)"
     ],
     "release_dates": [
       {
@@ -136,20 +136,20 @@
       49533
     ],
     "languages": [
-      "Ukrainian",
-      "Portuguese (Brazil)",
-      "Spanish (Spain)",
       "French",
-      "Italian",
-      "Chinese (Simplified)",
+      "Polish",
+      "Portuguese (Brazil)",
       "Chinese (Traditional)",
+      "Ukrainian",
       "Korean",
-      "Turkish",
       "Portuguese (Portugal)",
+      "Turkish",
+      "Chinese (Simplified)",
+      "German",
       "English",
       "Japanese",
-      "German",
-      "Polish",
+      "Italian",
+      "Spanish (Spain)",
       "Russian"
     ],
     "release_dates": [
@@ -231,20 +231,20 @@
       64808
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Spanish (Spain)",
       "French",
-      "Italian",
-      "Korean",
-      "Chinese (Simplified)",
-      "Chinese (Traditional)",
+      "Polish",
       "Turkish",
-      "Spanish (Mexico)",
-      "Japanese",
+      "Chinese (Traditional)",
+      "Portuguese (Brazil)",
+      "Korean",
       "Portuguese (Portugal)",
       "German",
-      "Polish",
-      "English"
+      "Japanese",
+      "English",
+      "Chinese (Simplified)",
+      "Italian",
+      "Spanish (Spain)",
+      "Spanish (Mexico)"
     ],
     "release_dates": [
       {
@@ -335,16 +335,16 @@
       20422
     ],
     "languages": [
-      "Portuguese (Brazil)",
-      "Spanish (Spain)",
-      "Russian",
       "French",
+      "Portuguese (Brazil)",
       "Korean",
       "Chinese (Simplified)",
+      "German",
+      "English",
       "Japanese",
       "Arabic",
-      "German",
-      "English"
+      "Spanish (Spain)",
+      "Russian"
     ],
     "release_dates": [
       {
@@ -382,6 +382,91 @@
         "date": null,
         "status": 6,
         "platform_name": "PlayStation 5"
+      }
+    ]
+  },
+  {
+    "id": 307220,
+    "name": "To Kill a God",
+    "cover": {
+      "id": 392874,
+      "image_id": "co8f56"
+    },
+    "rating": null,
+    "first_release_date": 1799712000,
+    "hypes": 9,
+    "status": null,
+    "follows": null,
+    "themes": [
+      1
+    ],
+    "pop_score": null,
+    "platforms": [
+      "Xbox Series X|S",
+      "Linux",
+      "PC (Microsoft Windows)"
+    ],
+    "platform_ids": [
+      169,
+      3,
+      6
+    ],
+    "genres": [
+      "Role-playing (RPG)",
+      "Indie"
+    ],
+    "genre_ids": [
+      12,
+      32
+    ],
+    "developers": [
+      "Glitch Factory"
+    ],
+    "developer_ids": [
+      10865
+    ],
+    "publishers": [
+      "Glitch Factory"
+    ],
+    "publisher_ids": [
+      10865
+    ],
+    "languages": [
+      "French",
+      "Portuguese (Brazil)",
+      "German",
+      "Japanese",
+      "English",
+      "Chinese (Simplified)",
+      "Russian"
+    ],
+    "release_dates": [
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 12,
+        "date": 1799712000,
+        "status": null,
+        "platform_name": "Linux"
+      },
+      {
+        "category": 0,
+        "y": 2027,
+        "m": 1,
+        "d": 12,
+        "date": 1799712000,
+        "status": null,
+        "platform_name": "PC (Microsoft Windows)"
+      },
+      {
+        "category": 2,
+        "y": 2027,
+        "m": 12,
+        "d": 31,
+        "date": 1830211200,
+        "status": 6,
+        "platform_name": "Xbox Series X|S"
       }
     ]
   }
